@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special New Year Delivery ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Caveat:wght@500;700&family=DM+Sans:wght@400;600;700&display=swap');
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ background:#fff8f0;
+ color:#513c4b;
+ font-family:'DM Sans',sans-serif;
+ background-image:radial-gradient(#eadce4 1px,transparent 1px);
+ background-size:18px 18px;
+}
+.wrap{max-width:760px;width:92%;margin:auto}
+section{text-align:center;padding:75px 0}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center}
+h1,h2{font-family:'Playfair Display',serif}
+h1{font-size:clamp(38px,9vw,65px)}
+h2{font-size:clamp(29px,7vw,43px)}
+.script{font:36px Caveat;color:#bd6383}
+.sub{color:#907888;line-height:1.7}
+button{cursor:pointer;font:inherit}
+.primary{
+ background:#b65e7c;color:white;border:0;
+ padding:14px 25px;border-radius:30px;
+ box-shadow:0 7px 18px #b65e7c35;
+ margin:5px;
+}
+.envelope-area{
+ height:220px;width:min(340px,85vw);
+ margin:40px auto;position:relative
+}
+.envelope{
+ position:absolute;inset:25px 0 0;
+ background:#ed9db5;border-radius:8px;
+ box-shadow:0 15px 30px #75475b35;
+}
+.front{
+ position:absolute;inset:0;z-index:3;
+ background:#efabc0;
+ clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);
+}
+.flap{
+ position:absolute;inset:0;z-index:4;
+ background:#f8c6d4;
+ clip-path:polygon(0 0,100% 0,50% 62%);
+ transform-origin:top;transition:1s;
+}
+.seal{
+ position:absolute;z-index:5;top:48%;left:50%;
+ transform:translate(-50%,-50%);
+ width:65px;height:65px;border-radius:50%;
+ background:#ae4f6e;color:white;
+ display:grid;place-items:center;font-size:27px;
+}
+.peek{
+ position:absolute;top:10px;left:8%;
+ width:84%;height:150px;background:#fffaf2;
+ display:grid;place-items:center;
+ font:25px Caveat;transition:1s;
+}
+.open .flap{transform:rotateX(180deg)}
+.open .peek{transform:translateY(-110px)}
+.open .seal{opacity:0}
+.hidden{display:none!important}
+.card{
+ background:#fffdf9;border:1px solid #f0e1e5;
+ border-radius:16px;padding:22px;margin:25px auto;
+ box-shadow:0 10px 28px #76536512;
+}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.photo{
+ background:white;padding:10px 10px 15px;
+ box-shadow:0 6px 20px #76536522;
+}
+.photo img{
+ width:100%;aspect-ratio:4/4.5;object-fit:cover
+}
+.caption{font:22px Caveat;margin-top:8px}
+.upload{font-size:12px;color:#a65b78;cursor:pointer}
+.month{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:15px;align-items:center;text-align:left;
+ background:white;padding:13px;border-radius:13px;
+ margin:20px 0;box-shadow:0 6px 20px #76536512;
+}
+.month img{width:100%;height:180px;object-fit:cover}
+.month h3{font:30px Caveat;color:#b65e7c;margin:0}
+.month p{font-size:13px;color:#907888;line-height:1.6}
+.month:nth-child(even) img{order:2}
+.vinyl{
+ height:110px;width:110px;border-radius:50%;
+ margin:15px auto;
+ background:repeating-radial-gradient(circle,#29232e 0 4px,#49404b 5px 7px);
+ display:grid;place-items:center;
+ animation:spin 5s linear infinite;
+ animation-play-state:paused;
+}
+.vinyl:after{
+ content:'♥';background:#d985a2;
+ padding:10px;border-radius:50%;color:white
+}
+.play{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+.receipt{
+ max-width:420px;text-align:center;
+ background:#fffdf8;border:1px dashed #d8b8c5;
+ padding:25px;margin:25px auto;
+}
+.receipt h3,.letter h3{font:30px Caveat;color:#b65e7c}
+.rowline{
+ display:flex;justify-content:space-between;
+ border-bottom:1px dashed #d8c5cc;
+ padding:12px 0;font-size:13px;
+}
+.stamp{
+ display:inline-block;border:2px dashed #c86e8a;
+ border-radius:50%;padding:20px;color:#c86e8a;
+ transform:rotate(-12deg);margin:20px;
+}
+.letter{max-width:520px;text-align:left}
+.letter p{font:17px/1.8 'Playfair Display',serif}
+.scratch{
+ position:relative;height:170px;
+ background:#f5dce7;border-radius:12px;
+ overflow:hidden;margin:20px auto;
+}
+.scratch strong{
+ position:absolute;inset:0;display:grid;
+ place-items:center;padding:20px;
+ font:27px Caveat;color:#a64e70;
+}
+canvas{
+ position:absolute;inset:0;width:100%;height:100%;
+ touch-action:none;
+}
+.fireworks{font-size:40px;animation:float 2s infinite alternate}
+@keyframes float{to{transform:translateY(-10px)}}
+footer{text-align:center;padding:40px;color:#987b8a}
+@media(max-width:520px){
+ .month{grid-template-columns:1fr}
+ .month:nth-child(even) img{order:0}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero" id="top">
+<div class="wrap">
+<div class="script">✦ A little surprise ✦</div>
+<h1>Special New Year<br>Delivery 💌</h1>
+<p>A little 2026 scrapbook, made just for you.</p>
+
+<div class="envelope-area" id="envelope">
+<div class="envelope">
+<div class="peek">A little gift for you ✨</div>
+<div class="flap"></div>
+<div class="front"></div>
+<div class="seal">♥</div>
+</div>
+</div>
+
+<button class="primary" id="unwrap">🎀 Tap to Unwrap</button>
+<p class="sub">Your surprise is waiting ♡</p>
+</div>
+</header>
+
+<main id="story" class="hidden">
+
+<section>
+<div class="wrap">
+<div class="script">Just for you ♡</div>
+<h2>Click to see your surprise</h2>
+<p class="sub">A few little moments worth keeping.</p>
+
+<div class="grid">
+<div class="photo">
+<img id="sur1" src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=700">
+<div class="caption">One of my favourites ✨</div>
+<label class="upload">Add photo
+<input type="file" accept="image/*" onchange="photo(this,'sur1')">
+</label>
+</div>
+
+<div class="photo">
+<img id="sur2" src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=700">
+<div class="caption">A moment to keep ♡</div>
+<label class="upload">Add photo
+<input type="file" accept="image/*" onchange="photo(this,'sur2')">
+</label>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="script">Press play & feel the moment</div>
+<h2>Our Little Soundtrack 🎧</h2>
+<div class="card">
+<div class="vinyl" id="vinyl"></div>
+<input type="file" id="musicFile" accept="audio/*">
+<br><br>
+<button class="primary" id="musicBtn">▶ Play Music</button>
+<audio id="audio"></audio>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="script">A year worth remembering</div>
+<h2>2026 Wrap Up ✨</h2>
+<p class="sub">Five chapters, countless memories.</p>
+<div id="months"></div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="script">Official Memory Archive</div>
+<h2>Our Memory Receipt 🧾</h2>
+<div class="receipt">
+<h3>♡ MEMORY RECEIPT ♡</h3>
+<div class="rowline"><span>SMILES SHARED</span><b>∞</b></div>
+<div class="rowline"><span>FAVOURITE MOMENTS</span><b>SO MANY</b></div>
+<div class="rowline"><span>LOVE & LAUGHTER</span><b>100%</b></div>
+<div class="rowline"><span>VALID UNTIL</span><b>FOREVER</b></div>
+<div class="stamp">KEPT<br>WITH LOVE</div>
+<p>No refunds on these memories. ♡</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="script">A little note from my heart</div>
+<h2>A Letter for 2027 💌</h2>
+<div class="card letter">
+<div class="script">Open when you need a smile</div>
+<h3>My favourite person,</h3>
+<p>As this year comes to an end, I just want you to know how grateful I am for every little moment, every laugh, and every memory.</p>
+<p>I hope 2027 brings you peace, happiness, beautiful surprises, and everything your heart is wishing for.</p>
+<p>Here's to more smiles, more adventures, and more us. ❤️</p>
+<h3>Always yours ♡</h3>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="script">One last little surprise</div>
+<h2>Scratch Your 2027 Promise ✨</h2>
+<div class="card">
+<div class="scratch">
+<strong>Keep choosing happiness, keep dreaming big, and never stop making beautiful memories. ❤️</strong>
+<canvas id="scratch"></canvas>
+</div>
+<p class="sub">Scratch with your finger to reveal your promise.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="script">And the story continues…</div>
+<h2>Our 2026 Memories ♡</h2>
+<div class="grid">
+
+<div class="photo">
+<img id="end1" src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=700">
+<div class="caption">The little things</div>
+<label class="upload">Add photo
+<input type="file" accept="image/*" onchange="photo(this,'end1')">
+</label>
+</div>
+
+<div class="photo">
+<img id="end2" src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=700">
+<div class="caption">The best days</div>
+<label class="upload">Add photo
+<input type="file" accept="image/*" onchange="photo(this,'end2')">
+</label>
+</div>
+
+</div>
+
+<div class="fireworks">🎆 ✨ 🎇</div>
+<h2>Hello, 2027! 🥂</h2>
+<p class="sub">May our next chapter be even more beautiful.</p>
+
+<button class="primary" onclick="fireworks()">🎆 Launch 2027 Fireworks</button>
+<button onclick="window.print()">♡ Save Story Card</button>
+<button onclick="location.href='#top'">↻ Replay Scrapbook</button>
+</div>
+</section>
+
+</main>
+
+<footer>MADE WITH LOVE · A LITTLE DIGITAL KEEPSAKE · ♡</footer>
+
+<script>
+const monthsData=[
+['August','The month of little beginnings and lovely moments.'],
+['September','A page filled with smiles I want to remember.'],
+['October','A collection of moments that felt like magic.'],
+['November','More reasons to be thankful for you.'],
+['December','The sweetest way to close this chapter.']
+];
+
+const pics=[
+'photo-1511988617509-a57c8a288659',
+'photo-1529333166437-7750a6dd5a70',
+'photo-1527529482837-4698179dc6ce',
+'photo-1511632765486-a01980e01a18',
+'photo-1511895426328-dc8714191300'
+];
+
+monthsData.forEach((m,i)=>{
+document.getElementById('months').insertAdjacentHTML('beforeend',`
+<div class="month">
+<div>
+<img id="month${i}" src="https://images.unsplash.com/${pics[i]}?w=700" alt="${m[0]} memory">
+<label class="upload">Add ${m[0]} photo
+<input type="file" accept="image/*" onchange="photo(this,'month${i}')">
+</label>
+</div>
+<div>
+<h3>${m[0]} 2026 ♡</h3>
+<p>${m[1]}</p>
+</div>
+</div>`);
+});
+
+document.getElementById('unwrap').onclick=()=>{
+document.getElementById('envelope').classList.add('open');
+setTimeout(()=>{
+document.getElementById('story').classList.remove('hidden');
+document.getElementById('story').scrollIntoView({behavior:'smooth'});
+},900);
+};
+
+function photo(input,id){
+if(input.files[0]){
+document.getElementById(id).src=URL.createObjectURL(input.files[0]);
+}
+}
+
+const audio=document.getElementById('audio');
+const musicBtn=document.getElementById('musicBtn');
+const vinyl=document.getElementById('vinyl');
+
+document.getElementById('musicFile').onchange=e=>{
+if(e.target.files[0]){
+audio.src=URL.createObjectURL(e.target.files[0]);
+}
+};
+
+musicBtn.onclick=()=>{
+if(!audio.src){
+alert('Please choose a music file first.');
+return;
+}
+if(audio.paused){
+audio.play();
+musicBtn.textContent='Ⅱ Pause Music';
+vinyl.classList.add('play');
+}else{
+audio.pause();
+musicBtn.textContent='▶ Play Music';
+vinyl.classList.remove('play');
+}
+};
+
+const canvas=document.getElementById('scratch');
+const ctx=canvas.getContext('2d');
+
+function initScratch(){
+let r=canvas.getBoundingClientRect();
+let d=window.devicePixelRatio||1;
+canvas.width=r.width*d;
+canvas.height=r.height*d;
+ctx.scale(d,d);
+ctx.fillStyle='#c88aa2';
+ctx.fillRect(0,0,r.width,r.height);
+ctx.fillStyle='white';
+ctx.font='bold 17px sans-serif';
+ctx.textAlign='center';
+ctx.fillText('✦ SCRATCH TO REVEAL ✦',r.width/2,r.height/2);
+ctx.globalCompositeOperation='destination-out';
+}
+
+setTimeout(initScratch,200);
+
+let drawing=false;
+
+canvas.onpointerdown=e=>{
+drawing=true;
+canvas.setPointerCapture(e.pointerId);
+scratch(e);
+};
+
+canvas.onpointermove=scratch;
+canvas.onpointerup=()=>drawing=false;
+canvas.onpointercancel=()=>drawing=false;
+
+function scratch(e){
+if(!drawing)return;
+let r=canvas.getBoundingClientRect();
+ctx.beginPath();
+ctx.arc(e.clientX-r.left,e.clientY-r.top,20,0,Math.PI*2);
+ctx.fill();
+}
+
+function fireworks(){
+for(let i=0;i<35;i++){
+let el=document.createElement('span');
+el.textContent=['🎆','✨','🎇','💖'][i%4];
+el.style.cssText=`
+position:fixed;
+left:${Math.random()*95}vw;
+top:${Math.random()*90}vh;
+font-size:28px;
+z-index:99;
+pointer-events:none`;
+document.body.appendChild(el);
+setTimeout(()=>el.remove(),2500);
+}
+}
+</script>
+</body>
+</html>
