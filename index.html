@@ -2,18 +2,59 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Special New Year Delivery · A little 2026 scrapbook</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600;700&display=swap');
 :root{--ink:#493747;--pink:#e98ba9;--rose:#c95e83;--cream:#fff9f0;--lav:#e9def4;--line:#eadde3}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background-color:#fff8f0;background-image:radial-gradient(#e8dce2 1px,transparent 1px),linear-gradient(90deg,transparent 49.8%,#f5e9e7 50%,transparent 50.2%);background-size:18px 18px,100% 100%;overflow-x:hidden}
-button{font:inherit;cursor:pointer;border:0}.wrap{width:min(760px,92vw);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;padding:35px 0;text-align:center;position:relative}.tiny{font:11px 'DM Mono';letter-spacing:2px;text-transform:uppercase;color:#a17d91}.hero h1{font:clamp(35px,8vw,62px) 'Playfair Display';line-height:1.05;margin:12px 0}.hero p{color:#876b7c}.envelope-area{margin:45px auto 20px;position:relative;width:min(340px,82vw);height:220px;perspective:900px}.envelope{position:absolute;inset:30px 0 0;background:#f2a9bd;border-radius:8px;box-shadow:0 18px 35px #9e6d7c35;overflow:visible}.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#f5b8c8,#e88eaa);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3;border-radius:8px}.env-flap{position:absolute;inset:0;background:#f8c5d1;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform 1s;z-index:4}.letter-peek{position:absolute;left:8%;width:84%;height:160px;top:8px;background:#fffaf2;border-radius:5px;display:grid;place-items:center;font:22px 'Caveat';transition:transform 1s;z-index:2}.seal{position:absolute;z-index:5;left:50%;top:48%;transform:translate(-50%,-50%);width:65px;height:65px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e7a2ad,#a74461 75%);box-shadow:0 4px 12px #76364b66;color:#ffe7e5;display:grid;place-items:center;font-size:25px;border:2px solid #e7b1b9}.open .env-flap{transform:rotateX(180deg)}.open .letter-peek{transform:translateY(-115px)}.open .seal{opacity:0;transition:opacity .4s}.primary{padding:14px 25px;border-radius:30px;background:#b65e7c;color:white;box-shadow:0 7px 18px #b65e7c35;font-weight:700}.hint{font-size:12px;color:#a17d91;margin-top:15px}.section{padding:85px 0 65px}.center{text-align:center}.script{font:clamp(30px,7vw,45px) 'Caveat';color:#b85f7e}.heading{font:clamp(28px,6vw,42px) 'Playfair Display';margin:8px 0 15px}.sub{color:#8b7280;line-height:1.7}.photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:32px auto}.photo{background:#fffdf8;padding:10px 10px 16px;box-shadow:0 7px 22px #6c4d5a20;transform:rotate(var(--r));position:relative}.photo img{width:100%;aspect-ratio:4/4.5;object-fit:cover;display:block;background:linear-gradient(135deg,#f3dce6,#e9e2f4)}.photo .cap{font:20px 'Caveat';text-align:center;margin-top:9px}.photo button{position:absolute;inset:10px 10px 42px;background:#4b3046c9;color:white;opacity:0;transition:.25s;font-weight:600}.photo:hover button,.photo:focus-within button{opacity:1}.music-card,.receipt,.letter-card,.promise,.ending-card{background:#fffdf8;border:1px solid #f0e1e5;border-radius:18px;padding:24px;box-shadow:0 12px 35px #6c4d5a12;margin:28px auto}.vinyl{width:110px;height:110px;border-radius:50%;margin:0 auto 15px;background:repeating-radial-gradient(circle,#24202a 0 3px,#39323d 4px 6px);display:grid;place-items:center;animation:spin 5s linear infinite;animation-play-state:paused}.vinyl.play{animation-play-state:running}.vinyl:after{content:'♥';display:grid;place-items:center;background:#d985a2;width:30px;height:30px;border-radius:50%;color:white}@keyframes spin{to{transform:rotate(360deg)}}.months{display:grid;gap:24px;margin-top:35px}.month{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;background:#fffdf9;padding:14px;border:1px solid #f0e3e5;border-radius:14px;box-shadow:0 8px 24px #6c4d5a0d}.month:nth-child(even) .month-pic{order:2}.month-pic{height:190px;background:linear-gradient(135deg,#f4d9e5,#e5dff0);border-radius:8px;overflow:hidden}.month-pic img{width:100%;height:100%;object-fit:cover}.month h3{font:28px 'Caveat';color:#b85f7e;margin:0}.month p{font-size:13px;line-height:1.6;color:#8b7280}.upload{font-size:11px;color:#a05c78;text-decoration:underline;cursor:pointer}.receipt{max-width:410px;background:repeating-linear-gradient(#fffdf8,#fffdf8 28px,#f3e9e8 29px)}.receipt h3{font:26px 'Caveat';text-align:center}.receipt-row{display:flex;justify-content:space-between;border-bottom:1px dashed #d8c5cc;padding:10px 0;font:13px 'DM Mono'}.stamp{display:inline-grid;place-items:center;border:2px dashed #c86e8a;color:#c86e8a;border-radius:50%;width:82px;height:82px;transform:rotate(-13deg);font:12px 'DM Mono';margin:20px}.letter-card{max-width:520px;padding:35px;background:#fffaf2}.letter-card h3{font:30px 'Caveat';color:#b85f7e}.letter-card p{font:17px/1.8 'Playfair Display';color:#6f5968}.scratchbox{position:relative;max-width:480px;margin:20px auto;height:170px;border-radius:14px;overflow:hidden;background:#f7e3eb;display:grid;place-items:center}.scratchbox strong{font:30px 'Caveat';color:#a64e70;padding:20px;text-align:center}.scratchbox canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.promise small{color:#987b8a}.fireworks{font-size:38px;letter-spacing:8px;animation:float 2s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-10px)}}.footer{padding:40px 0 70px;text-align:center;color:#987b8a;font:13px 'DM Mono'}.floaty{position:fixed;pointer-events:none;z-index:10;animation:rise 4s linear forwards}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}.tools{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}.secondary{padding:11px 17px;border:1px solid #d9a5b6;border-radius:25px;background:#fffaf2;color:#a65b78}.hide{display:none!important}
-.receipt{position:relative;overflow:visible}
-.stamp{font:12px 'DM Mono';cursor:pointer;background:#fff8f5;transition:transform .25s}
-.stamp:active{transform:rotate(-13deg) scale(.94)}
-.approved-badge{position:absolute;right:-16px;top:50%;transform:translate(35px,-50%) rotate(10deg) scale(.5);opacity:0;pointer-events:none;background:#c94f75;color:#fff;border:3px double #fff;border-radius:12px;padding:13px 15px;font:700 14px 'DM Mono';box-shadow:0 8px 24px #9d456655;z-index:4;white-space:nowrap}
-.approved-badge.show{animation:approvedPop .75s cubic-bezier(.2,.9,.25,1.25) forwards}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background-color:#fff8f0;background-image:radial-gradient(#e8dce2 1px,transparent 1px),linear-gradient(90deg,transparent 49.8%,#f5e9e7 50%,transparent 50.2%);background-size:18px 18px,100% 100%;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+.wrap{width:min(760px,92vw);margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;padding:35px 0;text-align:center;position:relative}
+.tiny{font:11px 'DM Mono';letter-spacing:2px;text-transform:uppercase;color:#a17d91}
+.hero h1{font:clamp(35px,8vw,62px) 'Playfair Display';line-height:1.05;margin:12px 0}
+.hero p{color:#876b7c}
+.envelope-area{margin:45px auto 20px;position:relative;width:min(340px,82vw);height:220px;perspective:900px}
+.envelope{position:absolute;inset:30px 0 0;background:#f2a9bd;border-radius:8px;box-shadow:0 18px 35px #9e6d7c35;overflow:visible}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#f5b8c8,#e88eaa);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3;border-radius:8px}
+.env-flap{position:absolute;inset:0;background:#f8c5d1;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform 1s;z-index:4}
+.letter-peek{position:absolute;left:8%;width:84%;height:160px;top:8px;background:#fffaf2;border-radius:5px;display:grid;place-items:center;font:22px 'Caveat';transition:transform 1s;z-index:2}
+.seal{position:absolute;z-index:5;left:50%;top:48%;transform:translate(-50%,-50%);width:65px;height:65px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e7a2ad,#a74461 75%);box-shadow:0 4px 12px #76364b66;color:#ffe7e5;display:grid;place-items:center;font-size:25px;border:2px solid #e7b1b9}
+.open .env-flap{transform:rotateX(180deg)}
+.open .letter-peek{transform:translateY(-115px)}
+.open .seal{opacity:0;transition:opacity .4s}
+.primary{padding:14px 25px;border-radius:30px;background:#b65e7c;color:white;box-shadow:0 7px 18px #b65e7c35;font-weight:700}
+.hint{font-size:12px;color:#a17d91;margin-top:15px}
+.section{padding:85px 0 65px}
+.center{text-align:center}
+.script{font:clamp(30px,7vw,45px) 'Caveat';color:#b85f7e}
+.heading{font:clamp(28px,6vw,42px) 'Playfair Display';margin:8px 0 15px}
+.sub{color:#8b7280;line-height:1.7}
+.photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:32px auto}
+.photo{background:#fffdf8;padding:10px 10px 16px;box-shadow:0 7px 22px #6c4d5a20;transform:rotate(var(--r));position:relative}
+.photo img{width:100%;aspect-ratio:4/4.5;object-fit:cover;display:block;background:linear-gradient(135deg,#f3dce6,#e9e2f4)}
+.photo .cap{font:20px 'Caveat';text-align:center;margin-top:9px}
+.music-card,.receipt,.letter-card,.promise,.ending-card{background:#fffdf8;border:1px solid #f0e1e5;border-radius:18px;padding:24px;box-shadow:0 12px 35px #6c4d5a12;margin:28px auto}
+.vinyl{width:110px;height:110px;border-radius:50%;margin:0 auto 15px;background:repeating-radial-gradient(circle,#24202a 0 3px,#39323d 4px 6px);display:grid;place-items:center;animation:spin 5s linear infinite;animation-play-state:paused}
+.vinyl.play{animation-play-state:running}
+.vinyl:after{content:'♥';display:grid;place-items:center;background:#d985a2;width:30px;height:30px;border-radius:50%;color:white}
+@keyframes spin{to{transform:rotate(360deg)}}
+.months{display:grid;gap:24px;margin-top:35px}
+.month{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;background:#fffdf9;padding:14px;border:1px solid #f0e3e5;border-radius:14px;box-shadow:0 8px 24px #6c4d5a0d}
+.month:nth-child(even) .month-pic{order:2}
+.month-pic{height:190px;background:linear-gradient(135deg,#f4d9e5,#e5dff0);border-radius:8px;overflow:hidden}
+.month-pic img{width:100%;height:100%;object-fit:cover}
+.month h3{font:28px 'Caveat';color:#b85f7e;margin:0}
+.month p{font-size:13px;line-height:1.6;color:#8b7280}
+.receipt{max-width:410px;background:repeating-linear-gradient(#fffdf8,#fffdf8 28px,#f3e9e8 29px);position:relative;overflow:visible}
+.receipt h3{font:26px 'Caveat';text-align:center}
+.receipt-row{display:flex;justify-content:space-between;border-bottom:1px dashed #d8c5cc;padding:10px 0;font:13px 'DM Mono'}
+.stamp{display:inline-grid;place-items:center;border:2px dashed #c86e8a;color:#c86e8a;border-radius:50%;width:82px;height:82px;transform:rotate(-13deg);font:12px 'DM Mono';margin:20px;background:#fff8f5}
+.approved-badge{position:absolute;right:-16px;top:50%;opacity:0;pointer-events:none;background:#c94f75;color:#fff;border:3px double #fff;border-radius:12px;padding:13px 15px;font:700 14px 'DM Mono';z-index:4;white-space:nowrap}
+.approved-badge.show{animation:approvedPop .75s forwards}
 @keyframes approvedPop{0%{opacity:0;transform:translate(35px,-50%) rotate(18deg) scale(.4)}65%{opacity:1;transform:translate(0,-50%) rotate(-8deg) scale(1.12)}100%{opacity:1;transform:translate(0,-50%) rotate(-7deg) scale(1)}}
 .letter-open-wrap{max-width:520px;margin:25px auto}
 .letter-envelope{position:relative;width:min(310px,78vw);height:180px;margin:22px auto 0;background:linear-gradient(145deg,#f4b2c4,#df819e);border-radius:10px;box-shadow:0 12px 25px #9e6d7c30;overflow:hidden;display:none}
@@ -22,101 +63,381 @@ button{font:inherit;cursor:pointer;border:0}.wrap{width:min(760px,92vw);margin:a
 .letter-envelope:before{content:'';position:absolute;inset:0;background:#f8c5d1;clip-path:polygon(0 0,100% 0,50% 65%);transform-origin:top;transition:transform .85s;z-index:2}
 .letter-envelope.open:before{transform:rotateX(180deg)}
 .letter-envelope:after{content:'♥';position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#a74461;color:#ffe7e5;border:2px solid #f3c1cd;z-index:3;font-size:22px}
-.letter-card{display:none}
+.letter-card{display:none;max-width:520px;padding:35px;background:#fffaf2}
 .letter-card.revealed{display:block;animation:letterAppear .65s ease both}
-@media(max-width:520px){.approved-badge{right:-7px;top:auto;bottom:-28px;transform:rotate(-7deg) scale(.5)}.approved-badge.show{animation:approvedPopMobile .75s cubic-bezier(.2,.9,.25,1.25) forwards}@keyframes approvedPopMobile{0%{opacity:0;transform:translateY(20px) rotate(15deg) scale(.4)}65%{opacity:1;transform:translateY(0) rotate(-9deg) scale(1.12)}100%{opacity:1;transform:rotate(-7deg) scale(1)}}}
-@media(max-width:520px){.month{grid-template-columns:1fr}.month:nth-child(even) .month-pic{order:0}.month-pic{height:220px}.photo-grid{gap:12px}.section{padding:65px 0 45px}}
-</style></head>
+.letter-card h3{font:30px 'Caveat';color:#b85f7e}
+.letter-card p{font:17px/1.8 'Playfair Display';color:#6f5968}
+.scratchbox{position:relative;max-width:480px;margin:20px auto;height:170px;border-radius:14px;overflow:hidden;background:#f7e3eb;display:grid;place-items:center}
+.scratchbox strong{font:30px 'Caveat';color:#a64e70;padding:20px;text-align:center}
+.scratchbox canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.promise{background:#fffdf8;border:1px solid #f0e1e5;border-radius:18px;padding:24px}
+.fireworks{font-size:38px;letter-spacing:8px;animation:float 2s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-10px)}}
+.footer{padding:40px 0 70px;text-align:center;color:#987b8a;font:13px 'DM Mono'}
+.floaty{position:fixed;pointer-events:none;z-index:10;animation:rise 4s linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.tools{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.secondary{padding:11px 17px;border:1px solid #d9a5b6;border-radius:25px;background:#fffaf2;color:#a65b78}
+.hide{display:none!important}
+.editor{margin:28px auto;padding:20px;background:#fffdf8;border:1px dashed #d9a5b6;border-radius:16px;text-align:left}
+.editor h3{font:25px 'Caveat';margin:0 0 8px;color:#b85f7e}
+.editor p{font-size:13px;color:#876b7c;line-height:1.5}
+.editor-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.editor label{font-size:12px;color:#876b7c}
+.editor select{width:100%;margin-top:5px;padding:10px;border:1px solid #e4cbd5;border-radius:9px;background:#fff;font:13px 'DM Sans';color:#493747}
+.editor .full{grid-column:1/-1}
+.editor .save{width:100%;margin-top:12px}
+.editor-note{font-size:12px;color:#876b7c}
+@media(max-width:520px){.approved-badge{right:-7px;top:auto;bottom:-28px}.month{grid-template-columns:1fr}.month:nth-child(even) .month-pic{order:0}.month-pic{height:220px}.photo-grid{gap:12px}.section{padding:65px 0 45px}.editor-row{grid-template-columns:1fr}}
+</style>
+</head>
 <body>
-<header class="hero" id="top"><div class="wrap">
-<div class="tiny">✦ A little surprise, wrapped with love ✦</div><h1>Special New Year<br>Delivery 💌</h1><p>A little 2026 scrapbook, made just for you.</p>
-<div class="envelope-area" id="env"><div class="envelope"><div class="letter-peek">A little gift for you ✨</div><div class="env-flap"></div><div class="env-front"></div><div class="seal">♥</div></div></div>
-<button class="primary" id="unwrap">🎀 Tap to Unwrap</button><div class="hint">take a deep breath… your surprise is waiting ♡</div></div></header>
+<header class="hero" id="top">
+<div class="wrap">
+<div class="tiny">✦ A little surprise, wrapped with love ✦</div>
+<h1>Special New Year<br>Delivery 💌</h1>
+<p>A little 2026 scrapbook, made just for you.</p>
+<div class="envelope-area" id="env">
+<div class="envelope">
+<div class="letter-peek">A little gift for you ✨</div>
+<div class="env-flap"></div><div class="env-front"></div><div class="seal">♥</div>
+</div>
+</div>
+<button class="primary" id="unwrap">🎀 Tap to Unwrap</button>
+<div class="hint">take a deep breath… your surprise is waiting ♡</div>
+</div>
+</header>
+
 <main id="story" class="hide">
-<section class="section center"><div class="wrap"><div class="script">just for you ♡</div><h2 class="heading">Click to see your surprise</h2><p class="sub">A few little moments that made this year special.</p>
+<section class="section center">
+<div class="wrap">
+<div class="script">just for you ♡</div>
+<h2 class="heading">Click to see your surprise</h2>
+<p class="sub">A few little moments that made this year special.</p>
 <div class="photo-grid">
-<div class="photo" style="--r:-3deg"><img id="sur1" src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=700" alt="Memory photo"><div class="cap">one of my favourites ✨</div><button onclick="choosePhoto('sur1')">Add your photo</button></div>
-<div class="photo" style="--r:3deg"><img id="sur2" src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=700" alt="Memory photo"><div class="cap">a moment to keep ♡</div><button onclick="choosePhoto('sur2')">Add your photo</button></div></div></div></section>
-<section class="section center"><div class="wrap"><div class="script">press play & feel the moment</div><h2 class="heading">Our little soundtrack 🎧</h2><div class="music-card"><div class="vinyl" id="vinyl"></div><button class="primary" id="musicBtn">▶ Play our song</button><p class="sub" id="musicStatus">Add a song from your phone to make it yours.</p><label class="upload">Choose music <input id="musicFile" type="file" accept="audio/*" hidden></label><audio id="audio"></audio></div></div></section>
-<section class="section"><div class="wrap center"><div class="script">a year worth remembering</div><h2 class="heading">2026 Wrap Up ✨</h2><p class="sub">Five chapters. Countless little memories.</p>
-<div class="months" id="months"></div></div></section>
-<section class="section center"><div class="wrap"><div class="script">official memory archive</div><h2 class="heading">Our Memory Receipt 🧾</h2><div class="receipt" id="memoryReceipt"><h3>♡ MEMORY RECEIPT ♡</h3><div class="receipt-row"><span>COMFORT LEVEL</span><b>1000%</b></div><div class="receipt-row"><span>FAVOURITE NOTIFICATION</span><b>YOU ♡</b></div><div class="receipt-row"><span>LATE-NIGHT TALKS</span><b>∞</b></div><div class="receipt-row"><span>HOURS OF LAUGHTER</span><b>1000 HRS</b></div><div class="receipt-row"><span>BEST DECISION</span><b>CHOOSING YOU</b></div><button class="stamp" id="receiptStamp" type="button">KEPT<br>WITH LOVE</button><div class="approved-badge" id="approvedBadge" aria-live="polite">APPROVED ❤️</div><p class="sub">No refunds on these memories. They're ours. ♡</p><small class="sub">Tap the stamp to approve our memories.</small></div></div></section>
-<section class="section center"><div class="wrap"><div class="script">a little note from my heart</div><h2 class="heading">A Letter for 2027 💌</h2><div class="letter-open-wrap"><button class="primary" id="openLetter" type="button">💌 Open Your Letter</button><div class="letter-envelope" id="letterEnvelope" aria-hidden="true"></div><div class="letter-card" id="letterCard"><div class="tiny">OPEN WHEN YOU NEED A SMILE</div><h3>My favourite person,</h3><p>As this year comes to an end, I just want you to know how grateful I am for every little moment, every laugh, and every memory. I hope 2027 brings you peace, happiness, beautiful surprises, and everything your heart is wishing for.</p><p>Whatever the new year brings, I hope we keep making memories worth saving. Here's to more smiles, more adventures, and more us. ❤️</p><h3>Always yours, Honey ❤️</h3></div></div></div></section>
-<section class="section center"><div class="wrap"><div class="script">one last little surprise</div><h2 class="heading">Scratch Your 2027 Promise ✨</h2><div class="promise"><div class="scratchbox"><strong>Keep choosing happiness, keep dreaming big, and never stop making beautiful memories. ❤️</strong><canvas id="scratch"></canvas></div><small>Use your finger or mouse to scratch and reveal your promise.</small></div></div></section>
-<section class="section center"><div class="wrap"><div class="script">and the story continues…</div><h2 class="heading">Our 2026 Memories ♡</h2><div class="photo-grid">
-<div class="photo" style="--r:2deg"><img id="end1" src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=700" alt="Celebration memory"><div class="cap">the little things</div><button onclick="choosePhoto('end1')">Add your photo</button></div>
-<div class="photo" style="--r:-2deg"><img id="end2" src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=700" alt="Friends memory"><div class="cap">the best kind of days</div><button onclick="choosePhoto('end2')">Add your photo</button></div></div><div class="fireworks">🎆 ✨ 🎇</div><h2 class="heading">Hello, 2027! 🥂</h2><p class="sub">May our next chapter be even more beautiful.</p><div class="tools"><button class="primary" onclick="fireworks()">🎆 Launch 2027 Fireworks</button><button class="secondary" onclick="window.print()">♡ Save Story Card</button><button class="secondary" onclick="location.href='#top'">↻ Replay Scrapbook</button></div></div></section>
-</main><div class="footer">MADE WITH LOVE · A LITTLE DIGITAL KEEPSAKE · ♡</div>
-<input id="photoPicker" type="file" accept="image/*" class="hide">
+<div class="photo" style="--r:-3deg"><img id="sur1" alt="Memory photo"><div class="cap">one of my favourites ✨</div></div>
+<div class="photo" style="--r:3deg"><img id="sur2" alt="Memory photo"><div class="cap">a moment to keep ♡</div></div>
+</div>
+</div>
+</section>
+
+<section class="section center">
+<div class="wrap">
+<div class="script">press play & feel the moment</div>
+<h2 class="heading">Our little soundtrack 🎧</h2>
+<div class="music-card">
+<div class="vinyl" id="vinyl"></div>
+<button class="primary" id="musicBtn">▶ Play our song</button>
+<p class="sub" id="musicStatus">A little song, saved with this gift ♡</p>
+<audio id="audio" preload="metadata"></audio>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap center">
+<div class="script">a year worth remembering</div>
+<h2 class="heading">2026 Wrap Up ✨</h2>
+<p class="sub">Five chapters. Countless little memories.</p>
+<div class="months" id="months"></div>
+</div>
+</section>
+
+<section class="section center">
+<div class="wrap">
+<div class="script">official memory archive</div>
+<h2 class="heading">Our Memory Receipt 🧾</h2>
+<div class="receipt">
+<h3>♡ MEMORY RECEIPT ♡</h3>
+<div class="receipt-row"><span>COMFORT LEVEL</span><b>1000%</b></div>
+<div class="receipt-row"><span>FAVOURITE NOTIFICATION</span><b>YOU ♡</b></div>
+<div class="receipt-row"><span>LATE-NIGHT TALKS</span><b>∞</b></div>
+<div class="receipt-row"><span>HOURS OF LAUGHTER</span><b>1000 HRS</b></div>
+<div class="receipt-row"><span>BEST DECISION</span><b>CHOOSING YOU</b></div>
+<button class="stamp" id="receiptStamp">KEPT<br>WITH LOVE</button>
+<div class="approved-badge" id="approvedBadge">APPROVED ❤️</div>
+<p class="sub">No refunds on these memories. They're ours. ♡</p>
+<small class="sub">Tap the stamp to approve our memories.</small>
+</div>
+</div>
+</section>
+
+<section class="section center">
+<div class="wrap">
+<div class="script">a little note from my heart</div>
+<h2 class="heading">A Letter for 2027 💌</h2>
+<div class="letter-open-wrap">
+<button class="primary" id="openLetter">💌 Open Your Letter</button>
+<div class="letter-envelope" id="letterEnvelope"></div>
+<div class="letter-card" id="letterCard">
+<div class="tiny">OPEN WHEN YOU NEED A SMILE</div>
+<h3>My favourite person,</h3>
+<p>As this year comes to an end, I just want you to know how grateful I am for every little moment, every laugh, and every memory. I hope 2027 brings you peace, happiness, beautiful surprises, and everything your heart is wishing for.</p>
+<p>Whatever the new year brings, I hope we keep making memories worth saving. Here's to more smiles, more adventures, and more us. ❤️</p>
+<h3>Always yours, Honey ❤️</h3>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section center">
+<div class="wrap">
+<div class="script">one last little surprise</div>
+<h2 class="heading">Scratch Your 2027 Promise ✨</h2>
+<div class="promise">
+<div class="scratchbox">
+<strong>Keep choosing happiness, keep dreaming big, and never stop making beautiful memories. ❤️</strong>
+<canvas id="scratch"></canvas>
+</div>
+<small>Use your finger or mouse to scratch and reveal your promise.</small>
+</div>
+</div>
+</section>
+
+<section class="section center">
+<div class="wrap">
+<div class="script">and the story continues…</div>
+<h2 class="heading">Our 2026 Memories ♡</h2>
+<div class="photo-grid">
+<div class="photo" style="--r:2deg"><img id="end1" alt="Celebration memory"><div class="cap">the little things</div></div>
+<div class="photo" style="--r:-2deg"><img id="end2" alt="Friends memory"><div class="cap">the best kind of days</div></div>
+</div>
+<div class="fireworks">🎆 ✨ 🎇</div>
+<h2 class="heading">Hello, 2027! 🥂</h2>
+<p class="sub">May our next chapter be even more beautiful.</p>
+<div class="tools">
+<button class="primary" onclick="fireworks()">🎆 Launch 2027 Fireworks</button>
+<button class="secondary" onclick="window.print()">♡ Save Story Card</button>
+<button class="secondary" onclick="location.href='#top'">↻ Replay Scrapbook</button>
+</div>
+</div>
+</section>
+</main>
+
+<section class="section" id="ownerTools">
+<div class="wrap">
+<div class="editor">
+<h3>✎ Owner's Photo Studio</h3>
+<p>Har jagah ke liye photo select karo, crop position adjust karo, preview dekho, phir Save Final Gift dabao.</p>
+<div id="editorRows"></div>
+<div class="editor-row">
+<label class="full">Background music
+<select id="musicChoice"></select>
+</label>
+</div>
+<button class="primary save" id="saveFinal">Save Final Gift ♡</button>
+<p class="editor-note" id="saveStatus">Save karne par updated index.html download hogi. Use GitHub mein upload karke commit karna zaroori hai; tabhi public link par final changes live honge.</p>
+</div>
+</div>
+</section>
+
+<div class="footer">MADE WITH LOVE · A LITTLE DIGITAL KEEPSAKE · ♡</div>
+
 <script>
-const monthsData=[['August','The month of little beginnings and lovely moments.'],['September','A page filled with smiles I want to remember.'],['October','A collection of moments that felt like magic.'],['November','More reasons to be thankful for you.'],['December','The sweetest way to close this chapter.']];
+const OWNER_ASSETS=[
+'IMG_20261025_185318_070.jpg',
+'Screenshot_20270101-002426.Instagram.jpg',
+'Screenshot_20270101-002426.Instagram.png',
+'Screenshot_20270101-004822.Instagram.jpg',
+'Snapchat-1490080560~2.jpg',
+'Snapchat-687921872.jpg',
+'Snapchat-874410775.jpg',
+'Snapchat-895863156.jpg',
+'file_00000000fddc92a79ed3648c34d3d773.png'
+];
+
+const REPO_RAW='https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/';
+const SONG=REPO_RAW+encodeURIComponent('Humnava Mere(KoshalWorld.Com).mp3');
+
+const slots=[
+['sur1','Opening memory'],
+['sur2','Second memory'],
+['month0','August 2026'],
+['month1','September 2026'],
+['month2','October 2026'],
+['month3','November 2026'],
+['month4','December 2026'],
+['end1','Final memory 1'],
+['end2','Final memory 2']
+];
+
+const monthsData=[
+['August','The month of little beginnings and lovely moments.'],
+['September','A page filled with smiles I want to remember.'],
+['October','A collection of moments that felt like magic.'],
+['November','More reasons to be thankful for you.'],
+['December','The sweetest way to close this chapter.']
+];
+
 const months=document.getElementById('months');
-monthsData.forEach(([m,desc],i)=>{let id='month'+i;months.insertAdjacentHTML('beforeend',`<article class="month"><div class="month-pic"><img id="${id}" src="https://images.unsplash.com/photo-${['1511988617509-a57c8a288659','1529333166437-7750a6dd5a70','1527529482837-4698179dc6ce','1511632765486-a01980e01a18','1511895426328-dc8714191300'][i]}?w=700" alt="${m} memory"></div><div><h3>${m} 2026 ♡</h3><p>${desc}</p><label class="upload">＋ Add ${m} photo <input type="file" accept="image/*" hidden onchange="setImage(event,'${id}')"></label></div></article>`)});
-document.getElementById('unwrap').onclick=()=>{document.getElementById('env').classList.add('open');document.getElementById('unwrap').textContent='♡ Your surprise is opening…';setTimeout(()=>{document.getElementById('story').classList.remove('hide');document.getElementById('story').scrollIntoView({behavior:'smooth'});document.getElementById('unwrap').textContent='Unwrapped with love ♡';initScratch();hearts()},900)};
-let target='';function choosePhoto(id){target=id;document.getElementById('photoPicker').click()}document.getElementById('photoPicker').onchange=e=>setImage(e,target);function setImage(e,id){let f=e.target.files[0];if(f)document.getElementById(id).src=URL.createObjectURL(f)}
-const audio=document.getElementById('audio'),btn=document.getElementById('musicBtn'),vinyl=document.getElementById('vinyl');
-document.getElementById('musicFile').onchange=e=>{let f=e.target.files[0];if(f){audio.src=URL.createObjectURL(f);document.getElementById('musicStatus').textContent=f.name;btn.textContent='▶ Play our song'}};
-btn.onclick=()=>{if(!audio.src){document.getElementById('musicStatus').textContent='First choose a music file from your phone.';document.getElementById('musicFile').click();return}if(audio.paused){audio.play();btn.textContent='Ⅱ Pause our song';vinyl.classList.add('play')}else{audio.pause();btn.textContent='▶ Play our song';vinyl.classList.remove('play')}};
-// Receipt stamp: show a side badge each time the stamp is tapped.
-const receiptStamp=document.getElementById('receiptStamp');
-const approvedBadge=document.getElementById('approvedBadge');
-receiptStamp.addEventListener('click',()=>{
-  approvedBadge.classList.remove('show');
-  void approvedBadge.offsetWidth;
-  approvedBadge.classList.add('show');
+monthsData.forEach(([m,desc],i)=>{
+months.insertAdjacentHTML('beforeend',`
+<article class="month">
+<div class="month-pic"><img id="month${i}" alt="${m} memory"></div>
+<div><h3>${m} 2026 ♡</h3><p>${desc}</p></div>
+</article>`);
 });
 
-// Letter stays completely hidden until the button is tapped.
+const defaultMap=[
+'Snapchat-687921872.jpg',
+'Snapchat-874410775.jpg',
+'IMG_20261025_185318_070.jpg',
+'Snapchat-1490080560~2.jpg',
+'Screenshot_20270101-002426.Instagram.jpg',
+'Screenshot_20270101-002426.Instagram.png',
+'Screenshot_20270101-004822.Instagram.jpg',
+'Snapchat-895863156.jpg',
+'file_00000000fddc92a79ed3648c34d3d773.png'
+];
+
+const config={photos:{},positions:{},music:SONG};
+
+slots.forEach(([id],i)=>{
+config.photos[id]=REPO_RAW+encodeURIComponent(defaultMap[i]);
+config.positions[id]='50% 50%';
+});
+
+function applyConfig(){
+slots.forEach(([id])=>{
+const el=document.getElementById(id);
+if(el){
+el.src=config.photos[id];
+el.style.objectPosition=config.positions[id]||'50% 50%';
+}
+});
+document.getElementById('audio').src=config.music;
+}
+
+function makeEditor(){
+const host=document.getElementById('editorRows');
+
+slots.forEach(([id,label])=>{
+const row=document.createElement('div');
+row.className='editor-row';
+
+const opts=OWNER_ASSETS.map(a=>
+`<option value="${REPO_RAW+encodeURIComponent(a)}">${a}</option>`
+).join('');
+
+row.innerHTML=`
+<label>${label}
+<select data-photo="${id}">${opts}</select>
+</label>
+<label>Crop position
+<select data-pos="${id}">
+<option value="50% 50%">Center</option>
+<option value="50% 20%">Top</option>
+<option value="50% 80%">Bottom</option>
+<option value="20% 50%">Left</option>
+<option value="80% 50%">Right</option>
+</select>
+</label>`;
+
+host.append(row);
+
+row.querySelector('[data-photo]').value=config.photos[id];
+row.querySelector('[data-pos]').value=config.positions[id];
+
+row.querySelectorAll('select').forEach(s=>{
+s.addEventListener('change',()=>{
+config.photos[id]=row.querySelector('[data-photo]').value;
+config.positions[id]=row.querySelector('[data-pos]').value;
+const img=document.getElementById(id);
+img.src=config.photos[id];
+img.style.objectPosition=config.positions[id];
+});
+});
+});
+}
+
+const audio=document.getElementById('audio');
+const btn=document.getElementById('musicBtn');
+const vinyl=document.getElementById('vinyl');
+
+btn.onclick=()=>{
+if(audio.paused){
+audio.play().then(()=>{
+btn.textContent='Ⅱ Pause our song';
+vinyl.classList.add('play');
+}).catch(()=>{
+document.getElementById('musicStatus').textContent='Tap Play once more to start the song.';
+});
+}else{
+audio.pause();
+btn.textContent='▶ Play our song';
+vinyl.classList.remove('play');
+}
+};
+
+audio.addEventListener('ended',()=>{
+btn.textContent='▶ Play our song';
+vinyl.classList.remove('play');
+});
+
+document.getElementById('musicChoice').innerHTML=
+`<option value="${SONG}">Humnava Mere (uploaded song)</option>`;
+
+document.getElementById('musicChoice').addEventListener('change',e=>{
+config.music=e.target.value;
+audio.src=config.music;
+});
+
+document.getElementById('unwrap').onclick=()=>{
+document.getElementById('env').classList.add('open');
+document.getElementById('unwrap').textContent='♡ Your surprise is opening…';
+setTimeout(()=>{
+document.getElementById('story').classList.remove('hide');
+document.getElementById('story').scrollIntoView({behavior:'smooth'});
+document.getElementById('unwrap').textContent='Unwrapped with love ♡';
+initScratch();
+hearts();
+},900);
+};
+
+document.getElementById('receiptStamp').addEventListener('click',()=>{
+const b=document.getElementById('approvedBadge');
+b.classList.remove('show');
+void b.offsetWidth;
+b.classList.add('show');
+});
+
 document.getElementById('openLetter').addEventListener('click',()=>{
-  const openBtn=document.getElementById('openLetter');
-  const envelope=document.getElementById('letterEnvelope');
-  const letter=document.getElementById('letterCard');
-  if(openBtn.disabled)return;
-  openBtn.disabled=true;
-  openBtn.textContent='♡ Opening your letter…';
-  envelope.classList.add('show');
-  setTimeout(()=>envelope.classList.add('open'),80);
-  setTimeout(()=>{
-    letter.classList.add('revealed');
-    openBtn.classList.add('hide');
-    envelope.classList.add('hide');
-    letter.scrollIntoView({behavior:'smooth',block:'center'});
-  },850);
+const b=document.getElementById('openLetter');
+const e=document.getElementById('letterEnvelope');
+const l=document.getElementById('letterCard');
+if(b.disabled)return;
+b.disabled=true;
+b.textContent='♡ Opening your letter…';
+e.classList.add('show');
+setTimeout(()=>e.classList.add('open'),80);
+setTimeout(()=>{
+l.classList.add('revealed');
+b.classList.add('hide');
+e.classList.add('hide');
+l.scrollIntoView({behavior:'smooth',block:'center'});
+},850);
 });
 
-function hearts(){for(let i=0;i<18;i++){let el=document.createElement('span');el.className='floaty';el.textContent=['♡','💗','✨','💕'][i%4];el.style.left=Math.random()*95+'vw';el.style.bottom='-30px';el.style.fontSize=(16+Math.random()*20)+'px';document.body.append(el);setTimeout(()=>el.remove(),4200)}}
-function fireworks(){for(let i=0;i<30;i++){let el=document.createElement('span');el.className='floaty';el.textContent=['🎆','✨','🎇','💖'][i%4];el.style.left=Math.random()*95+'vw';el.style.bottom='10vh';el.style.fontSize='25px';document.body.append(el);setTimeout(()=>el.remove(),4200)}}
-const c=document.getElementById('scratch'),ctx=c.getContext('2d');
-let drawing=false,scratchReady=false,lastScratchWidth=0,lastScratchHeight=0;
-function initScratch(){
-  const r=c.getBoundingClientRect();
-  if(!r.width||!r.height)return;
-  const d=window.devicePixelRatio||1;
-  c.width=Math.round(r.width*d);c.height=Math.round(r.height*d);
-  ctx.setTransform(d,0,0,d,0,0);
-  ctx.globalCompositeOperation='source-over';
-  ctx.fillStyle='#c88aa2';ctx.fillRect(0,0,r.width,r.height);
-  ctx.fillStyle='#fff4f7';ctx.font='bold 17px "DM Sans"';ctx.textAlign='center';
-  ctx.fillText('✦ SCRATCH TO REVEAL ✦',r.width/2,r.height/2);
-  ctx.globalCompositeOperation='destination-out';
-  scratchReady=true;lastScratchWidth=r.width;lastScratchHeight=r.height;
+function hearts(){
+for(let i=0;i<18;i++){
+let el=document.createElement('span');
+el.className='floaty';
+el.textContent=['♡','💗','✨','💕'][i%4];
+el.style.left=Math.random()*95+'vw';
+el.style.bottom='-30px';
+el.style.fontSize=(16+Math.random()*20)+'px';
+document.body.append(el);
+setTimeout(()=>el.remove(),4200);
 }
-function scratch(e){
-  if(!drawing||!scratchReady)return;
-  const r=c.getBoundingClientRect();
-  const x=e.clientX-r.left,y=e.clientY-r.top;
-  ctx.beginPath();ctx.arc(x,y,22,0,Math.PI*2);ctx.fill();
 }
-c.addEventListener('pointerdown',e=>{
-  if(!scratchReady)initScratch();
-  drawing=true;c.setPointerCapture(e.pointerId);scratch(e);
-});
-c.addEventListener('pointermove',scratch);
-c.addEventListener('pointerup',()=>drawing=false);
-c.addEventListener('pointercancel',()=>drawing=false);
-window.addEventListener('resize',()=>{
-  if(document.getElementById('story').classList.contains('hide'))return;
-  const r=c.getBoundingClientRect();
-  if(r.width&&r.height&&(Math.abs(r.width-lastScratchWidth)>1||Math.abs(r.height-lastScratchHeight)>1))initScratch();
-});
-</script></body></html>
+
+function fireworks(){
+for(let i=0;i<30;i++){
+let el=document.createElement('span');
+el.className='floaty';
+el.textContent=['🎆','✨','🎇','💖'][i%4];
+el.style.left=Math.random()*95+'vw';
+el.style.bottom='10vh';
+el.style.fontSize='25px';
+document.body.append(el);
+setTimeout(()=>el.remo
