@@ -1,7 +1,5 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fff8f0">
@@ -103,34 +101,34 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="tiny">✦ A little surprise, wrapped with love ✦</div>
 <h1>Special New Year<br>Delivery 💌</h1>
 <p>A little 2026 scrapbook, made just for you.</p>
-<div class="envelope-area" id="env"><div class="envelope">
+<div class="envelope-area open" id="env"><div class="envelope">
 <div class="letter-peek">A little gift for you ✨</div>
 <div class="env-flap"></div><div class="env-front"></div><div class="seal">♥</div>
 </div></div>
-<button class="primary" id="unwrap">🎀 Tap to Unwrap</button>
+<button class="primary" id="unwrap" disabled="">Unwrapped with love ♡</button>
 <div class="hint">take a deep breath… your surprise is waiting ♡</div>
 </div>
 </header>
 
-<main id="story" class="hide">
+<main id="story" class="">
 <section class="section center"><div class="wrap">
 <div class="script">just for you ♡</div>
 <h2 class="heading">Click to see your surprise</h2>
 <p class="sub">A few little moments that made this year special.</p>
 <div class="photo-grid">
-<div class="photo" style="--r:-3deg"><img id="sur1" alt="Memory photo"><div class="cap">one of my favourites ✨</div></div>
-<div class="photo" style="--r:3deg"><img id="sur2" alt="Memory photo"><div class="cap">a moment to keep ♡</div></div>
+<div class="photo" style="--r:-3deg"><img id="sur1" alt="Memory photo" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-687921872.jpg" style="object-position: 50% 50%;"><div class="cap">one of my favourites ✨</div></div>
+<div class="photo" style="--r:3deg"><img id="sur2" alt="Memory photo" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-874410775.jpg" style="object-position: 50% 50%;"><div class="cap">a moment to keep ♡</div></div>
 </div>
 </div></section>
 
 <section class="section center"><div class="wrap">
-<div class="script">press play & feel the moment</div>
+<div class="script">press play &amp; feel the moment</div>
 <h2 class="heading">Our little soundtrack 🎧</h2>
 <div class="music-card">
-<div class="vinyl" id="vinyl"></div>
-<button class="primary" id="musicBtn">▶ Play our song</button>
-<p class="sub" id="musicStatus">A little song, saved with this gift ♡</p>
-<audio id="audio" preload="metadata"></audio>
+<div class="vinyl play" id="vinyl"></div>
+<button class="primary" id="musicBtn">Ⅱ Pause our song</button>
+<p class="sub" id="musicStatus">Playing our little song ♡</p>
+<audio id="audio" preload="metadata" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Humnava%20Mere(KoshalWorld.Com).mp3"></audio>
 </div>
 </div></section>
 
@@ -138,7 +136,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="script">a year worth remembering</div>
 <h2 class="heading">2026 Wrap Up ✨</h2>
 <p class="sub">Five chapters. Countless little memories.</p>
-<div class="months" id="months"></div>
+<div class="months" id="months"><article class="month"><div class="month-pic"><img id="month0" alt="August memory" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/IMG_20261025_185318_070.jpg" style="object-position: 50% 50%;"></div><div><h3>August 2026 ♡</h3><p>The month of little beginnings and lovely moments.</p></div></article><article class="month"><div class="month-pic"><img id="month1" alt="September memory" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-1490080560~2.jpg" style="object-position: 50% 50%;"></div><div><h3>September 2026 ♡</h3><p>A page filled with smiles I want to remember.</p></div></article><article class="month"><div class="month-pic"><img id="month2" alt="October memory" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.jpg" style="object-position: 50% 50%;"></div><div><h3>October 2026 ♡</h3><p>A collection of moments that felt like magic.</p></div></article><article class="month"><div class="month-pic"><img id="month3" alt="November memory" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.png" style="object-position: 50% 50%;"></div><div><h3>November 2026 ♡</h3><p>More reasons to be thankful for you.</p></div></article><article class="month"><div class="month-pic"><img id="month4" alt="December memory" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-004822.Instagram.jpg" style="object-position: 50% 50%;"></div><div><h3>December 2026 ♡</h3><p>The sweetest way to close this chapter.</p></div></article></div>
 </div></section>
 
 <section class="section center"><div class="wrap">
@@ -179,7 +177,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <h2 class="heading">Scratch Your 2027 Promise ✨</h2>
 <div class="promise"><div class="scratchbox">
 <strong>Keep choosing happiness, keep dreaming big, and never stop making beautiful memories. ❤️</strong>
-<canvas id="scratch"></canvas>
+<canvas id="scratch" width="696" height="340"></canvas>
 </div><small>Use your finger or mouse to scratch and reveal your promise.</small></div>
 </div></section>
 
@@ -187,8 +185,8 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="script">and the story continues…</div>
 <h2 class="heading">Our 2026 Memories ♡</h2>
 <div class="photo-grid">
-<div class="photo" style="--r:2deg"><img id="end1" alt="Celebration memory"><div class="cap">the little things</div></div>
-<div class="photo" style="--r:-2deg"><img id="end2" alt="Memory"><div class="cap">the best kind of days</div></div>
+<div class="photo" style="--r:2deg"><img id="end1" alt="Celebration memory" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-895863156.jpg" style="object-position: 50% 50%;"><div class="cap">the little things</div></div>
+<div class="photo" style="--r:-2deg"><img id="end2" alt="Memory" src="https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/file_00000000fddc92a79ed3648c34d3d773.png" style="object-position: 50% 50%;"><div class="cap">the best kind of days</div></div>
 </div>
 <div class="fireworks">🎆 ✨ 🎇</div>
 <h2 class="heading">Hello, 2027! 🥂</h2>
@@ -202,16 +200,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 </main>
 
 <!-- OWNER PHOTO STUDIO: removed automatically from the recipient copy -->
-<section class="section" id="ownerTools">
-<div class="wrap"><div class="editor">
-<h3>✎ Owner's Photo Studio</h3>
-<p>Select a photo for each memory, adjust its crop position, then save your final gift.</p>
-<div id="editorRows"></div>
-<div class="editor-row"><label class="full">Background music<select id="musicChoice"></select></label></div>
-<button class="primary save" id="saveFinal">Save Final Gift ♡</button>
-<p id="saveStatus">Save the final gift, then publish the downloaded HTML on GitHub.</p>
-</div></div>
-</section>
+
 
 <div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true">
 <button type="button" id="closeLightbox" aria-label="Close photo">×</button>
@@ -223,7 +212,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 'use strict';
 
 // When you save, this value is replaced with your selected photos and music.
-window.SAVED_GIFT = null;
+window.SAVED_GIFT = {"photos":{"sur1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-687921872.jpg","sur2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-874410775.jpg","month0":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/IMG_20261025_185318_070.jpg","month1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-1490080560~2.jpg","month2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.jpg","month3":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.png","month4":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-004822.Instagram.jpg","end1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-895863156.jpg","end2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/file_00000000fddc92a79ed3648c34d3d773.png"},"positions":{"sur1":"50% 50%","sur2":"50% 50%","month0":"50% 50%","month1":"50% 50%","month2":"50% 50%","month3":"50% 50%","month4":"50% 50%","end1":"50% 50%","end2":"50% 50%"},"music":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Humnava%20Mere(KoshalWorld.Com).mp3"};
 
 const OWNER_ASSETS = [
 'IMG_20261025_185318_070.jpg',
@@ -273,21 +262,6 @@ music:window.SAVED_GIFT?.music||SONG
 slots.forEach(([id],i)=>{
 if(!config.photos[id])config.photos[id]=REPO_RAW+encodeURIComponent(defaults[i]);
 if(!config.positions[id])config.positions[id]='50% 50%';
-});
-
-const monthsData=[
-['August','The month of little beginnings and lovely moments.'],
-['September','A page filled with smiles I want to remember.'],
-['October','A collection of moments that felt like magic.'],
-['November','More reasons to be thankful for you.'],
-['December','The sweetest way to close this chapter.']
-];
-
-monthsData.forEach(([name,description],i)=>{
-const article=document.createElement('article');
-article.className='month';
-article.innerHTML=`<div class="month-pic"><img id="month${i}" alt="${name} memory"></div><div><h3>${name} 2026 ♡</h3><p>${description}</p></div>`;
-document.getElementById('months').appendChild(article);
 });
 
 const audio=document.getElementById('audio');
@@ -349,16 +323,6 @@ audio.addEventListener('play',syncMusic);
 audio.addEventListener('pause',syncMusic);
 audio.addEventListener('ended',syncMusic);
 audio.addEventListener('error',()=>{musicStatus.textContent='Song could not load. Please check the GitHub song file.';syncMusic();});
-
-const musicChoice=document.getElementById('musicChoice');
-musicChoice.innerHTML=`<option value="${SONG}">Humnava Mere (uploaded song)</option>`;
-musicChoice.value=config.music;
-musicChoice.addEventListener('change',()=>{
-audio.pause();
-config.music=musicChoice.value;
-audio.src=config.music;
-syncMusic();
-});
 
 document.getElementById('unwrap').addEventListener('click',()=>{
 const story=document.getElementById('story');
@@ -476,54 +440,6 @@ setTimeout(()=>item.remove(),4000);
 document.getElementById('printBtn').addEventListener('click',()=>window.print());
 document.getElementById('replayBtn').addEventListener('click',()=>window.location.reload());
 
-document.getElementById('saveFinal').addEventListener('click',()=>{
-const status=document.getElementById('saveStatus');
-try{
-const data={photos:{...config.photos},positions:{...config.positions},music:config.music};
-const serialized=JSON.stringify(data).replace(/</g,'\\u003c');
-const finalDocument=document.documentElement.cloneNode(true);
-
-// Store selected settings inside the final public page.
-let settingsScript=finalDocument.querySelector('#savedSettings');
-if(!settingsScript){
-settingsScript=document.createElement('script');
-settingsScript.id='savedSettings';
-settingsScript.type='application/json';
-finalDocument.querySelector('body').appendChild(settingsScript);
-}
-settingsScript.textContent=serialized;
-
-// Remove all owner-only editing controls from recipient page.
-const ownerPanel=finalDocument.querySelector('#ownerTools');
-if(ownerPanel)ownerPanel.remove();
-
-// Remove owner editor functions and controls from public page.
-const publicScripts=finalDocument.querySelectorAll('script');
-publicScripts.forEach(node=>{
-if(node.textContent.includes('window.SAVED_GIFT = null;')){
-node.textContent=node.textContent
-.replace('window.SAVED_GIFT = null;','window.SAVED_GIFT = '+serialized+';');
-}
-});
-
-const finalHtml='<!DOCTYPE html>\n'+finalDocument.outerHTML;
-const blob=new Blob([finalHtml],{type:'text/html;charset=utf-8'});
-const url=URL.createObjectURL(blob);
-const link=document.createElement('a');
-link.href=url;
-link.download='index.html';
-document.body.appendChild(link);
-link.click();
-link.remove();
-setTimeout(()=>URL.revokeObjectURL(url),5000);
-
-status.textContent='Final recipient version downloaded. Upload it to GitHub to publish your private gift. ♡';
-}catch(error){
-console.error(error);
-status.textContent='Could not save the final gift. Please try again.';
-}
-});
-
 const photoLightbox=document.getElementById('photoLightbox');
 const lightboxImage=document.getElementById('lightboxImage');
 const lightboxCaption=document.getElementById('lightboxCaption');
@@ -544,11 +460,11 @@ photoLightbox.addEventListener('click',e=>{if(e.target===photoLightbox)closePhot
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto();});
 
 document.querySelectorAll('.photo img,.month-pic img').forEach(img=>{
-img.addEventListener('error',()=>{img.alt='Photo could not load. Check GitHub file names.';});
+img.addEventListener('error',()=>{img.alt='Photo could not load. Check GitHub file names.';img.removeAttribute('src');});
 });
 
-makeEditor();
 applyConfig();
 </script>
-</body>
-</html>
+
+
+<script id="savedSettings" type="application/json">{"photos":{"sur1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-687921872.jpg","sur2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-874410775.jpg","month0":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/IMG_20261025_185318_070.jpg","month1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-1490080560~2.jpg","month2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.jpg","month3":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.png","month4":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-004822.Instagram.jpg","end1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-895863156.jpg","end2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/file_00000000fddc92a79ed3648c34d3d773.png"},"positions":{"sur1":"50% 50%","sur2":"50% 50%","month0":"50% 50%","month1":"50% 50%","month2":"50% 50%","month3":"50% 50%","month4":"50% 50%","end1":"50% 50%","end2":"50% 50%"},"music":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Humnava%20Mere(KoshalWorld.Com).mp3"}</script></body></html>
