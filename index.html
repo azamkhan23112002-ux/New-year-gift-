@@ -1,98 +1,454 @@
+
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fff8f0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Special New Year Delivery 💌</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600;700&display=swap');
 
-:root{--ink:#493747;--rose:#b65e7c;--pink:#e98ba9;--cream:#fff9f0}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:#fff8f0;background-image:radial-gradient(#e8dce2 1px,transparent 1px);background-size:18px 18px;overflow-x:hidden}
-button,select{font:inherit;cursor:pointer}
-button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offset:3px}
-.wrap{width:min(760px,92vw);margin:auto}
-.hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:35px 0;text-align:center}
-.tiny{font:11px 'DM Mono',monospace;letter-spacing:2px;color:#a17d91;text-transform:uppercase}
-.hero h1{font:clamp(35px,8vw,62px) 'Playfair Display',serif;line-height:1.05;margin:12px 0}
-.hero p,.sub{color:#876b7c;line-height:1.7}
-.envelope-area{margin:45px auto 20px;width:min(340px,82vw);height:220px;position:relative}
-.envelope{position:absolute;inset:30px 0 0;background:#f2a9bd;border-radius:8px;box-shadow:0 18px 35px #9e6d7c35}
-.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#f5b8c8,#e88eaa);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3}
-.env-flap{position:absolute;inset:0;background:#f8c5d1;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform 1s;z-index:4}
-.letter-peek{position:absolute;left:8%;width:84%;height:160px;top:8px;background:#fffaf2;border-radius:5px;display:grid;place-items:center;font:22px 'Caveat',cursive;transition:transform 1s;z-index:2}
-.seal{position:absolute;z-index:5;left:50%;top:48%;transform:translate(-50%,-50%);width:65px;height:65px;border-radius:50%;background:#a74461;color:white;display:grid;place-items:center;font-size:25px}
-.open .env-flap{transform:rotateX(180deg);z-index:1}
-.open .letter-peek{transform:translateY(-115px)}
-.open .seal{opacity:0}
-.primary{padding:14px 25px;border-radius:30px;background:var(--rose);color:white;border:0;font-weight:700;box-shadow:0 7px 18px #b65e7c35}
-.primary:disabled{opacity:.7;cursor:default}
-.hint{font-size:12px;color:#a17d91;margin-top:15px}
-.hide{display:none!important}
-.section{padding:75px 0 60px}
-.center{text-align:center}
-.script{font:clamp(30px,7vw,45px) 'Caveat',cursive;color:#b85f7e}
-.heading{font:clamp(28px,6vw,42px) 'Playfair Display',serif;margin:8px 0 15px}
-.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:32px auto}
-.photo{background:#fffdf8;padding:10px 10px 16px;box-shadow:0 7px 22px #6c4d5a20;transform:rotate(var(--r))}
-.photo img{width:100%;aspect-ratio:4/4.5;object-fit:cover;display:block;background:#f3dce6}
-.cap{font:20px 'Caveat',cursive;text-align:center;margin-top:9px}
-.music-card,.receipt,.promise,.letter-card{background:#fffdf8;border:1px solid #f0e1e5;border-radius:18px;padding:24px;box-shadow:0 12px 35px #6c4d5a12;margin:28px auto}
-.vinyl{width:110px;height:110px;border-radius:50%;margin:0 auto 15px;background:repeating-radial-gradient(circle,#24202a 0 3px,#39323d 4px 6px);display:grid;place-items:center;animation:spin 5s linear infinite;animation-play-state:paused}
-.vinyl:after{content:'♥';display:grid;place-items:center;background:#d985a2;width:30px;height:30px;border-radius:50%;color:white}
-.vinyl.play{animation-play-state:running}
-@keyframes spin{to{transform:rotate(360deg)}}
-.months{display:grid;gap:24px;margin-top:35px}
-.month{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;background:#fffdf9;padding:14px;border:1px solid #f0e3e5;border-radius:14px}
-.month:nth-child(even) .month-pic{order:2}
-.month-pic{height:190px;background:#f4d9e5;border-radius:8px;overflow:hidden}
-.month-pic img{width:100%;height:100%;object-fit:cover}
-.month h3{font:28px 'Caveat',cursive;color:#b85f7e;margin:0}
-.month p{font-size:13px;line-height:1.6;color:#8b7280}
-.receipt{max-width:410px;background:repeating-linear-gradient(#fffdf8,#fffdf8 28px,#f3e9e8 29px);position:relative}
-.receipt h3{font:26px 'Caveat',cursive;text-align:center}
-.receipt-row{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed #d8c5cc;padding:10px 0;font:12px 'DM Mono',monospace}
-.stamp{display:inline-grid;place-items:center;border:2px dashed #c86e8a;color:#c86e8a;border-radius:50%;width:82px;height:82px;transform:rotate(-13deg);font:12px 'DM Mono',monospace;margin:20px;background:#fff8f5}
-.approved-badge{position:absolute;right:8px;top:50%;opacity:0;pointer-events:none;background:#c94f75;color:white;border-radius:12px;padding:13px;font:700 14px 'DM Mono',monospace}
-.approved-badge.show{animation:pop .75s forwards}
-@keyframes pop{0%{opacity:0;transform:scale(.4) rotate(18deg)}70%{opacity:1;transform:scale(1.1) rotate(-8deg)}100%{opacity:1;transform:scale(1) rotate(-7deg)}}
-.letter-open-wrap{max-width:520px;margin:25px auto}
-.letter-envelope{display:none;position:relative;width:min(310px,78vw);height:180px;margin:22px auto;background:#e88eaa;border-radius:10px}
-.letter-envelope.show{display:block}
-.letter-envelope:before{content:'';position:absolute;inset:0;background:#f8c5d1;clip-path:polygon(0 0,100% 0,50% 65%);transform-origin:top;transition:transform .85s}
-.letter-envelope.open:before{transform:rotateX(180deg)}
-.letter-card{display:none;max-width:520px;padding:35px}
-.letter-card.revealed{display:block;animation:appear .6s ease}
-.letter-card h3{font:30px 'Caveat',cursive;color:#b85f7e}
-.letter-card p{font:17px/1.8 'Playfair Display',serif;color:#6f5968}
-@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.scratchbox{position:relative;max-width:480px;margin:20px auto;height:170px;border-radius:14px;overflow:hidden;background:#f7e3eb;display:grid;place-items:center}
-.scratchbox strong{font:25px 'Caveat',cursive;color:#a64e70;padding:20px;text-align:center}
-.scratchbox canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
-.fireworks{font-size:38px;letter-spacing:8px}
-.footer{padding:40px 0 70px;text-align:center;color:#987b8a;font:13px 'DM Mono',monospace}
-.floaty{position:fixed;pointer-events:none;z-index:9999;animation:rise 4s linear forwards}
-@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
-.tools{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.secondary{padding:11px 17px;border:1px solid #d9a5b6;border-radius:25px;background:#fffaf2;color:#a65b78}
-.editor{margin:28px auto;padding:20px;background:#fffdf8;border:1px dashed #d9a5b6;border-radius:16px}
-.editor h3{font:25px 'Caveat',cursive;color:#b85f7e;margin:0}
-.editor p{font-size:13px;color:#876b7c;line-height:1.5}
-.editor-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:12px 0}
-.editor label{font-size:12px;color:#876b7c}
-.editor select{width:100%;margin-top:5px;padding:10px;border:1px solid #e4cbd5;border-radius:9px;background:white;color:#493747}
-.editor .full{grid-column:1/-1}
-.editor .save{width:100%;margin-top:12px}
-@media(max-width:520px){.month{grid-template-columns:1fr}.month:nth-child(even) .month-pic{order:0}.month-pic{height:220px}.section{padding:60px 0 45px}.editor-row{grid-template-columns:minmax(0,1fr)}.receipt-row{font-size:10px}}
-@media print{#ownerTools,.tools,.hero,#openLetter,#letterEnvelope,.scratchbox canvas{display:none!important}.letter-card{display:block}body{background:white}.section{padding:20px 0}}
-.photo img,.month-pic img{cursor:zoom-in}
-.photo-lightbox{position:fixed;inset:0;z-index:10000;background:#241923ef;display:none;align-items:center;justify-content:center;padding:22px}
+:root {
+  --ink:#493747;
+  --pink:#e98ba9;
+  --rose:#c95e83;
+  --cream:#fff9f0;
+}
+
+* { box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  margin:0;
+  color:var(--ink);
+  font-family:'DM Sans',sans-serif;
+  background:#fff8f0;
+  background-image:radial-gradient(#e8dce2 1px,transparent 1px);
+  background-size:18px 18px;
+  overflow-x:hidden;
+}
+
+button,select { font:inherit; cursor:pointer; }
+
+.wrap { width:min(760px,92vw); margin:auto; }
+
+.hero {
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  padding:35px 0;
+  text-align:center;
+}
+
+.tiny {
+  font:11px 'DM Mono';
+  letter-spacing:2px;
+  color:#a17d91;
+  text-transform:uppercase;
+}
+
+.hero h1 {
+  font:clamp(35px,8vw,62px) 'Playfair Display';
+  line-height:1.05;
+  margin:12px 0;
+}
+
+.hero p,.sub { color:#876b7c; line-height:1.7; }
+
+.envelope-area {
+  margin:45px auto 20px;
+  width:min(340px,82vw);
+  height:220px;
+  position:relative;
+}
+
+.envelope {
+  position:absolute;
+  inset:30px 0 0;
+  background:#f2a9bd;
+  border-radius:8px;
+  box-shadow:0 18px 35px #9e6d7c35;
+}
+
+.env-front {
+  position:absolute;
+  inset:0;
+  background:linear-gradient(145deg,#f5b8c8,#e88eaa);
+  clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);
+  z-index:3;
+}
+
+.env-flap {
+  position:absolute;
+  inset:0;
+  background:#f8c5d1;
+  clip-path:polygon(0 0,100% 0,50% 62%);
+  transform-origin:top;
+  transition:transform 1s;
+  z-index:4;
+}
+
+.letter-peek {
+  position:absolute;
+  left:8%;
+  width:84%;
+  height:160px;
+  top:8px;
+  background:#fffaf2;
+  border-radius:5px;
+  display:grid;
+  place-items:center;
+  font:22px 'Caveat';
+  transition:transform 1s;
+}
+
+.seal {
+  position:absolute;
+  z-index:5;
+  left:50%;
+  top:48%;
+  transform:translate(-50%,-50%);
+  width:65px;
+  height:65px;
+  border-radius:50%;
+  background:#a74461;
+  color:white;
+  display:grid;
+  place-items:center;
+  font-size:25px;
+}
+
+.open .env-flap { transform:rotateX(180deg); }
+.open .letter-peek { transform:translateY(-115px); }
+.open .seal { opacity:0; }
+
+.primary {
+  padding:14px 25px;
+  border-radius:30px;
+  background:#b65e7c;
+  color:white;
+  border:0;
+  font-weight:700;
+  box-shadow:0 7px 18px #b65e7c35;
+}
+
+.primary:disabled { opacity:.7; }
+
+.hint { font-size:12px; color:#a17d91; margin-top:15px; }
+
+.hide { display:none !important; }
+
+.section { padding:75px 0 60px; }
+.center { text-align:center; }
+
+.script {
+  font:clamp(30px,7vw,45px) 'Caveat';
+  color:#b85f7e;
+}
+
+.heading {
+  font:clamp(28px,6vw,42px) 'Playfair Display';
+  margin:8px 0 15px;
+}
+
+.photo-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  margin:32px auto;
+}
+
+.photo {
+  background:#fffdf8;
+  padding:10px 10px 16px;
+  box-shadow:0 7px 22px #6c4d5a20;
+  transform:rotate(var(--r));
+}
+
+.photo img {
+  width:100%;
+  aspect-ratio:4/4.5;
+  object-fit:cover;
+  display:block;
+  background:#f3dce6;
+}
+
+.cap {
+  font:20px 'Caveat';
+  text-align:center;
+  margin-top:9px;
+}
+
+.music-card,.receipt,.promise,.letter-card {
+  background:#fffdf8;
+  border:1px solid #f0e1e5;
+  border-radius:18px;
+  padding:24px;
+  box-shadow:0 12px 35px #6c4d5a12;
+  margin:28px auto;
+}
+
+.vinyl {
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  margin:0 auto 15px;
+  background:repeating-radial-gradient(circle,#24202a 0 3px,#39323d 4px 6px);
+  display:grid;
+  place-items:center;
+  animation:spin 5s linear infinite;
+  animation-play-state:paused;
+}
+
+.vinyl:after {
+  content:'♥';
+  display:grid;
+  place-items:center;
+  background:#d985a2;
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  color:white;
+}
+
+.vinyl.play { animation-play-state:running; }
+
+@keyframes spin { to { transform:rotate(360deg); } }
+
+.months { display:grid; gap:24px; margin-top:35px; }
+
+.month {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+  align-items:center;
+  background:#fffdf9;
+  padding:14px;
+  border:1px solid #f0e3e5;
+  border-radius:14px;
+}
+
+.month:nth-child(even) .month-pic { order:2; }
+
+.month-pic {
+  height:190px;
+  background:#f4d9e5;
+  border-radius:8px;
+  overflow:hidden;
+}
+
+.month-pic img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.month h3 { font:28px 'Caveat'; color:#b85f7e; margin:0; }
+.month p { font-size:13px; line-height:1.6; color:#8b7280; }
+
+.receipt {
+  max-width:410px;
+  background:repeating-linear-gradient(#fffdf8,#fffdf8 28px,#f3e9e8 29px);
+  position:relative;
+}
+
+.receipt h3 { font:26px 'Caveat'; text-align:center; }
+
+.receipt-row {
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  border-bottom:1px dashed #d8c5cc;
+  padding:10px 0;
+  font:12px 'DM Mono';
+}
+
+.stamp {
+  display:inline-grid;
+  place-items:center;
+  border:2px dashed #c86e8a;
+  color:#c86e8a;
+  border-radius:50%;
+  width:82px;
+  height:82px;
+  transform:rotate(-13deg);
+  font:12px 'DM Mono';
+  margin:20px;
+  background:#fff8f5;
+}
+
+.approved-badge {
+  position:absolute;
+  right:-10px;
+  top:50%;
+  opacity:0;
+  background:#c94f75;
+  color:white;
+  border-radius:12px;
+  padding:13px;
+  font:700 14px 'DM Mono';
+}
+
+.approved-badge.show {
+  animation:pop .75s forwards;
+}
+
+@keyframes pop {
+  0% { opacity:0; transform:scale(.4) rotate(18deg); }
+  70% { opacity:1; transform:scale(1.1) rotate(-8deg); }
+  100% { opacity:1; transform:scale(1) rotate(-7deg); }
+}
+
+.letter-open-wrap { max-width:520px; margin:25px auto; }
+
+.letter-envelope {
+  display:none;
+  position:relative;
+  width:min(310px,78vw);
+  height:180px;
+  margin:22px auto;
+  background:#e88eaa;
+  border-radius:10px;
+}
+
+.letter-envelope.show { display:block; }
+
+.letter-envelope:before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:#f8c5d1;
+  clip-path:polygon(0 0,100% 0,50% 65%);
+  transform-origin:top;
+  transition:transform .85s;
+}
+
+.letter-envelope.open:before { transform:rotateX(180deg); }
+
+.letter-card { display:none; max-width:520px; padding:35px; }
+.letter-card.revealed { display:block; animation:appear .6s ease; }
+.letter-card h3 { font:30px 'Caveat'; color:#b85f7e; }
+.letter-card p { font:17px/1.8 'Playfair Display'; color:#6f5968; }
+
+@keyframes appear {
+  from { opacity:0; transform:translateY(12px); }
+  to { opacity:1; transform:none; }
+}
+
+.scratchbox {
+  position:relative;
+  max-width:480px;
+  margin:20px auto;
+  height:170px;
+  border-radius:14px;
+  overflow:hidden;
+  background:#f7e3eb;
+  display:grid;
+  place-items:center;
+}
+
+.scratchbox strong {
+  font:25px 'Caveat';
+  color:#a64e70;
+  padding:20px;
+  text-align:center;
+}
+
+.scratchbox canvas {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  touch-action:none;
+}
+
+.fireworks { font-size:38px; letter-spacing:8px; }
+
+.footer {
+  padding:40px 0 70px;
+  text-align:center;
+  color:#987b8a;
+  font:13px 'DM Mono';
+}
+
+.floaty {
+  position:fixed;
+  pointer-events:none;
+  z-index:10;
+  animation:rise 4s linear forwards;
+}
+
+@keyframes rise {
+  to { transform:translateY(-110vh) rotate(35deg); opacity:0; }
+}
+
+.tools {
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:18px;
+}
+
+.secondary {
+  padding:11px 17px;
+  border:1px solid #d9a5b6;
+  border-radius:25px;
+  background:#fffaf2;
+  color:#a65b78;
+}
+
+.editor {
+  margin:28px auto;
+  padding:20px;
+  background:#fffdf8;
+  border:1px dashed #d9a5b6;
+  border-radius:16px;
+}
+
+.editor h3 { font:25px 'Caveat'; color:#b85f7e; margin:0; }
+.editor p { font-size:13px; color:#876b7c; line-height:1.5; }
+
+.editor-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin:12px 0;
+}
+
+.editor label { font-size:12px; color:#876b7c; }
+
+.editor select {
+  width:100%;
+  margin-top:5px;
+  padding:10px;
+  border:1px solid #e4cbd5;
+  border-radius:9px;
+  background:white;
+  color:#493747;
+}
+
+.editor .full { grid-column:1/-1; }
+.editor .save { width:100%; margin-top:12px; }
+
+
+.photo-lightbox{position:fixed;inset:0;z-index:10000;background:#241923eF;display:none;align-items:center;justify-content:center;padding:22px}
 .photo-lightbox.show{display:flex}
-.photo-lightbox img{max-width:100%;max-height:80vh;border-radius:12px}
+.photo-lightbox figure{margin:0;width:min(92vw,620px);text-align:center}
+.photo-lightbox img{width:100%;max-height:78vh;object-fit:contain;border-radius:12px;background:#fff}
+.photo-lightbox figcaption{font:22px 'Caveat';color:#fff;margin-top:12px}
 .photo-lightbox button{position:absolute;top:16px;right:18px;border:0;border-radius:50%;width:42px;height:42px;background:#fff;color:#493747;font-size:24px}
+.photo img{cursor:zoom-in}
+@media(max-width:520px) {
+  .month { grid-template-columns:1fr; }
+  .month:nth-child(even) .month-pic { order:0; }
+  .month-pic { height:220px; }
+  .section { padding:60px 0 45px; }
+  .editor-row { grid-template-columns:1fr; }
+  .receipt-row { font-size:10px; }
+}
 </style>
 </head>
 
@@ -103,6 +459,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="tiny">✦ A little surprise, wrapped with love ✦</div>
 <h1>Special New Year<br>Delivery 💌</h1>
 <p>A little 2026 scrapbook, made just for you.</p>
+
 <div class="envelope-area" id="env">
 <div class="envelope">
 <div class="letter-peek">A little gift for you ✨</div>
@@ -111,7 +468,8 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="seal">♥</div>
 </div>
 </div>
-<button type="button" class="primary" id="unwrap">🎀 Tap to Unwrap</button>
+
+<button class="primary" id="unwrap">🎀 Tap to Unwrap</button>
 <div class="hint">take a deep breath… your surprise is waiting ♡</div>
 </div>
 </header>
@@ -121,22 +479,29 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <section class="section center">
 <div class="wrap">
 <div class="script">just for you ♡</div>
-<h2 class="heading">Here is your surprise</h2>
+<h2 class="heading">Click to see your surprise</h2>
 <p class="sub">A few little moments that made this year special.</p>
+
 <div class="photo-grid">
-<div class="photo" style="--r:-3deg"><img id="sur1" alt="Memory photo"><div class="cap">one of my favourites ✨</div></div>
-<div class="photo" style="--r:3deg"><img id="sur2" alt="Memory photo"><div class="cap">a moment to keep ♡</div></div>
+<div class="photo" style="--r:-3deg">
+<img id="sur1" alt="Memory photo">
+<div class="cap">one of my favourites ✨</div>
+</div>
+<div class="photo" style="--r:3deg">
+<img id="sur2" alt="Memory photo">
+<div class="cap">a moment to keep ♡</div>
+</div>
 </div>
 </div>
 </section>
 
 <section class="section center">
 <div class="wrap">
-<div class="script">press play &amp; feel the moment</div>
+<div class="script">press play & feel the moment</div>
 <h2 class="heading">Our little soundtrack 🎧</h2>
 <div class="music-card">
 <div class="vinyl" id="vinyl"></div>
-<button type="button" class="primary" id="musicBtn">▶ Play our song</button>
+<button class="primary" id="musicBtn">▶ Play our song</button>
 <p class="sub" id="musicStatus">A little song, saved with this gift ♡</p>
 <audio id="audio" preload="metadata"></audio>
 </div>
@@ -163,7 +528,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="receipt-row"><span>LATE-NIGHT TALKS</span><b>∞</b></div>
 <div class="receipt-row"><span>HOURS OF LAUGHTER</span><b>1000 HRS</b></div>
 <div class="receipt-row"><span>BEST DECISION</span><b>CHOOSING YOU</b></div>
-<button type="button" class="stamp" id="receiptStamp">KEPT<br>WITH LOVE</button>
+<button class="stamp" id="receiptStamp">KEPT<br>WITH LOVE</button>
 <div class="approved-badge" id="approvedBadge">APPROVED ❤️</div>
 <p class="sub">No refunds on these memories. They're ours. ♡</p>
 <small class="sub">Tap the stamp to approve our memories.</small>
@@ -175,8 +540,9 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="wrap">
 <div class="script">a little note from my heart</div>
 <h2 class="heading">A Letter for 2027 💌</h2>
+
 <div class="letter-open-wrap">
-<button type="button" class="primary" id="openLetter">💌 Open Your Letter</button>
+<button class="primary" id="openLetter">💌 Open Your Letter</button>
 <div class="letter-envelope" id="letterEnvelope"></div>
 <div class="letter-card" id="letterCard">
 <div class="tiny">OPEN WHEN YOU NEED A SMILE</div>
@@ -207,44 +573,58 @@ button:focus-visible,select:focus-visible{outline:3px solid #d985a2;outline-offs
 <div class="wrap">
 <div class="script">and the story continues…</div>
 <h2 class="heading">Our 2026 Memories ♡</h2>
+
 <div class="photo-grid">
-<div class="photo" style="--r:2deg"><img id="end1" alt="Celebration memory"><div class="cap">the little things</div></div>
-<div class="photo" style="--r:-2deg"><img id="end2" alt="Memory"><div class="cap">the best kind of days</div></div>
+<div class="photo" style="--r:2deg">
+<img id="end1" alt="Celebration memory">
+<div class="cap">the little things</div>
 </div>
+<div class="photo" style="--r:-2deg">
+<img id="end2" alt="Memory">
+<div class="cap">the best kind of days</div>
+</div>
+</div>
+
 <div class="fireworks">🎆 ✨ 🎇</div>
 <h2 class="heading">Hello, 2027! 🥂</h2>
 <p class="sub">May our next chapter be even more beautiful.</p>
+
 <div class="tools">
-<button type="button" class="primary" id="fireworksBtn">🎆 Launch 2027 Fireworks</button>
-<button type="button" class="secondary" id="printBtn">♡ Save Story Card</button>
-<button type="button" class="secondary" id="replayBtn">↻ Replay Scrapbook</button>
+<button class="primary" id="fireworksBtn">🎆 Launch 2027 Fireworks</button>
+<button class="secondary" id="printBtn">♡ Save Story Card</button>
+<button class="secondary" id="replayBtn">↻ Replay Scrapbook</button>
 </div>
 </div>
 </section>
 </main>
 
+<section class="section" id="ownerTools">
+<div class="wrap">
+<div class="editor">
+<h3>✎ Owner's Photo Studio</h3>
+<p>Select a photo for each memory, adjust its crop position, then save your final gift.</p>
+<div id="editorRows"></div>
+<div class="editor-row">
+<label class="full">Background music
+<select id="musicChoice"></select>
+</label>
+</div>
+<button class="primary save" id="saveFinal">Save Final Gift ♡</button>
+<p id="saveStatus">After saving, upload the downloaded index.html to GitHub and commit the change to publish your selections.</p>
+</div>
+</div>
+</section>
 
-
-<div class="photo-lightbox" id="photoLightbox" role="dialog" aria-label="Memory photo">
-<button type="button" id="closeLightbox" aria-label="Close photo">×</button>
-<img id="lightboxImage" alt="Selected memory">
+<div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-label="Memory photo">
+  <button type="button" id="closeLightbox" aria-label="Close photo">×</button>
+  <figure><img id="lightboxImage" alt="Selected memory"><figcaption id="lightboxCaption">A little memory ♡</figcaption></figure>
 </div>
 
 <div class="footer">MADE WITH LOVE · A LITTLE DIGITAL KEEPSAKE · ♡</div>
 
-<!-- Saved settings are stored here. Do not remove this element. -->
-<script type="application/json" id="savedGiftData">{"photos":{"sur1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-687921872.jpg","sur2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-874410775.jpg","month0":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/IMG_20261025_185318_070.jpg","month1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-1490080560~2.jpg","month2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.jpg","month3":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-002426.Instagram.png","month4":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Screenshot_20270101-004822.Instagram.jpg","end1":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Snapchat-895863156.jpg","end2":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/file_00000000fddc92a79ed3648c34d3d773.png"},"positions":{"sur1":"50% 50%","sur2":"50% 50%","month0":"50% 50%","month1":"50% 50%","month2":"50% 50%","month3":"50% 50%","month4":"50% 50%","end1":"50% 50%","end2":"50% 50%"},"music":"https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/Humnava%20Mere(KoshalWorld.Com).mp3"}</script>
-
 <script>
-'use strict';
-
-// Page बदलने से पहले का original HTML (Save इसी से बनता है)
-const ORIGINAL_HTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-
-if('scrollRestoration' in history) history.scrollRestoration = 'manual';
-
-const REPO_RAW = 'https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/';
-const SONG = REPO_RAW + encodeURIComponent('Humnava Mere(KoshalWorld.Com).mp3');
+/* Saved settings are inserted here by Save Final Gift. */
+window.SAVED_GIFT = null;
 
 const OWNER_ASSETS = [
 'IMG_20261025_185318_070.jpg',
@@ -258,287 +638,171 @@ const OWNER_ASSETS = [
 'file_00000000fddc92a79ed3648c34d3d773.png'
 ];
 
+const REPO_RAW =
+'https://raw.githubusercontent.com/azamkhan23112002-ux/New-year-gift-/main/';
+
+const SONG = REPO_RAW + encodeURIComponent('Humnava Mere(KoshalWorld.Com).mp3');
+
 const slots = [
-['sur1','Opening memory','Snapchat-687921872.jpg'],
-['sur2','Second memory','Snapchat-874410775.jpg'],
-['month0','August 2026','IMG_20261025_185318_070.jpg'],
-['month1','September 2026','Snapchat-1490080560~2.jpg'],
-['month2','October 2026','Screenshot_20270101-002426.Instagram.jpg'],
-['month3','November 2026','Screenshot_20270101-002426.Instagram.png'],
-['month4','December 2026','Screenshot_20270101-004822.Instagram.jpg'],
-['end1','Final memory 1','Snapchat-895863156.jpg'],
-['end2','Final memory 2','file_00000000fddc92a79ed3648c34d3d773.png']
+['sur1','Opening memory'],
+['sur2','Second memory'],
+['month0','August 2026'],
+['month1','September 2026'],
+['month2','October 2026'],
+['month3','November 2026'],
+['month4','December 2026'],
+['end1','Final memory 1'],
+['end2','Final memory 2']
 ];
 
-const $ = id => document.getElementById(id);
+const defaults = [
+'Snapchat-687921872.jpg',
+'Snapchat-874410775.jpg',
+'IMG_20261025_185318_070.jpg',
+'Snapchat-1490080560~2.jpg',
+'Screenshot_20270101-002426.Instagram.jpg',
+'Screenshot_20270101-002426.Instagram.png',
+'Screenshot_20270101-004822.Instagram.jpg',
+'Snapchat-895863156.jpg',
+'file_00000000fddc92a79ed3648c34d3d773.png'
+];
 
-let saved = {};
-try {
-  saved = JSON.parse($('savedGiftData').textContent) || {};
-} catch(error) {
-  saved = {};
-}
-
+const saved = window.SAVED_GIFT || {};
 const config = {
-  photos:{...saved.photos},
-  positions:{...saved.positions},
-  music:saved.music || SONG
+photos:{...(saved.photos || {})},
+positions:{...(saved.positions || {})},
+music:saved.music || SONG
 };
 
-slots.forEach(([id,,file])=>{
-  config.photos[id] = config.photos[id] || REPO_RAW + encodeURIComponent(file);
-  config.positions[id] = config.positions[id] || '50% 50%';
+slots.forEach(([id],i)=>{
+config.photos[id] ||= REPO_RAW + encodeURIComponent(defaults[i]);
+config.positions[id] ||= '50% 50%';
 });
 
-[
+const monthsData = [
 ['August','The month of little beginnings and lovely moments.'],
 ['September','A page filled with smiles I want to remember.'],
 ['October','A collection of moments that felt like magic.'],
 ['November','More reasons to be thankful for you.'],
 ['December','The sweetest way to close this chapter.']
-].forEach(([name,description],i)=>{
-  const article = document.createElement('article');
-  article.className = 'month';
-  article.innerHTML = `
-    <div class="month-pic"><img id="month${i}" alt="${name} memory"></div>
-    <div><h3>${name} 2026 ♡</h3><p>${description}</p></div>`;
-  $('months').appendChild(article);
+];
+
+const months = document.getElementById('months');
+
+monthsData.forEach(([name,description],i)=>{
+const article = document.createElement('article');
+article.className = 'month';
+article.innerHTML = `
+<div class="month-pic">
+<img id="month${i}" alt="${name} memory">
+</div>
+<div>
+<h3>${name} 2026 ♡</h3>
+<p>${description}</p>
+</div>`;
+months.appendChild(article);
 });
 
-const audio = $('audio');
-const musicBtn = $('musicBtn');
-const vinyl = $('vinyl');
-const musicStatus = $('musicStatus');
-
-function showPhoto(id){
-  const img = $(id);
-  img.src = config.photos[id];
-  img.style.objectPosition = config.positions[id];
+function applyConfig(){
+slots.forEach(([id])=>{
+const img = document.getElementById(id);
+if(!img)return;
+img.src = config.photos[id];
+img.style.objectPosition = config.positions[id];
+});
+audio.src = config.music;
 }
 
-slots.forEach(([id])=>showPhoto(id));
-audio.src = config.music;
-
-if($('ownerTools')){
-slots.forEach(([id,label])=>{
-  const row = document.createElement('div');
-  row.className = 'editor-row';
-
-  const options = OWNER_ASSETS.map(file=>
-    `<option value="${REPO_RAW + encodeURIComponent(file)}">${file}</option>`
-  ).join('');
-
-  row.innerHTML = `
-    <label>${label}<select data-photo>${options}</select></label>
-    <label>Crop position
-      <select data-pos>
-        <option value="50% 50%">Center</option>
-        <option value="50% 20%">Top</option>
-        <option value="50% 80%">Bottom</option>
-        <option value="20% 50%">Left</option>
-        <option value="80% 50%">Right</option>
-      </select>
-    </label>`;
-
-  $('editorRows').appendChild(row);
-
-  const photoSelect = row.querySelector('[data-photo]');
-  const posSelect = row.querySelector('[data-pos]');
-  photoSelect.value = config.photos[id];
-  posSelect.value = config.positions[id];
-
-  row.addEventListener('change',()=>{
-    config.photos[id] = photoSelect.value;
-    config.positions[id] = posSelect.value;
-    showPhoto(id);
+// Show a clear message if a GitHub photo URL is unavailable.
+document.querySelectorAll('.photo img,.month-pic img').forEach(img=>{
+  img.addEventListener('error',()=>{
+    img.alt = 'Photo could not load. Check that the file exists in the GitHub repository.';
+    img.style.background = '#f3dce6';
   });
 });
 
+function makeEditor(){
+const host = document.getElementById('editorRows');
+if(!host) return; // Recipient version has no Owner Photo Studio.
+
+slots.forEach(([id,label])=>{
+const row = document.createElement('div');
+row.className = 'editor-row';
+
+const options = OWNER_ASSETS.map(file=>{
+const url = REPO_RAW + encodeURIComponent(file);
+return `<option value="${url}">${file}</option>`;
+}).join('');
+
+row.innerHTML = `
+<label>${label}
+<select data-photo="${id}">${options}</select>
+</label>
+<label>Crop position
+<select data-pos="${id}">
+<option value="50% 50%">Center</option>
+<option value="50% 20%">Top</option>
+<option value="50% 80%">Bottom</option>
+<option value="20% 50%">Left</option>
+<option value="80% 50%">Right</option>
+</select>
+</label>`;
+
+host.appendChild(row);
+
+const photoSelect = row.querySelector('[data-photo]');
+const posSelect = row.querySelector('[data-pos]');
+
+photoSelect.value = config.photos[id];
+posSelect.value = config.positions[id];
+
+function update(){
+config.photos[id] = photoSelect.value;
+config.positions[id] = posSelect.value;
+const img = document.getElementById(id);
+img.src = config.photos[id];
+img.style.objectPosition = config.positions[id];
 }
+
+photoSelect.addEventListener('change',update);
+posSelect.addEventListener('change',update);
+});
+}
+
+const audio = document.getElementById('audio');
+const musicBtn = document.getElementById('musicBtn');
+const vinyl = document.getElementById('vinyl');
+const musicStatus = document.getElementById('musicStatus');
 
 musicBtn.addEventListener('click',async()=>{
-  if(!audio.paused){
-    audio.pause();
-    return;
-  }
-  try{
-    await audio.play();
-    musicStatus.textContent = 'Playing our little song ♡';
-  }catch(error){
-    musicStatus.textContent = 'Song could not start. Check the song file and internet connection.';
-  }
-});
-
-audio.addEventListener('play',()=>{
-  musicBtn.textContent = 'Ⅱ Pause our song';
-  vinyl.classList.add('play');
-});
-
-['pause','ended'].forEach(type=>audio.addEventListener(type,()=>{
-  musicBtn.textContent = '▶ Play our song';
-  vinyl.classList.remove('play');
-  musicStatus.textContent = 'A little song, saved with this gift ♡';
-}));
-
-if($('ownerTools')){
-const musicChoice = $('musicChoice');
-musicChoice.innerHTML = `<option value="${SONG}">Humnava Mere (uploaded song)</option>`;
-musicChoice.value = config.music;
-musicChoice.addEventListener('change',()=>{
-  config.music = musicChoice.value;
-  audio.src = config.music;
-});
-
+if(audio.paused){
+try{
+await audio.play();
+musicBtn.textContent = 'Ⅱ Pause our song';
+vinyl.classList.add('play');
+musicStatus.textContent = 'Playing our little song ♡';
+}catch(error){
+musicStatus.textContent = 'Song could not start. Please check your internet connection.';
 }
-
-$('unwrap').addEventListener('click',()=>{
-  const button = $('unwrap');
-  $('env').classList.add('open');
-  button.disabled = true;
-  button.textContent = '♡ Your surprise is opening…';
-
-  setTimeout(()=>{
-    $('story').classList.remove('hide');
-    button.textContent = 'Unwrapped with love ♡';
-    initScratch();
-    hearts();
-    $('story').scrollIntoView({behavior:'smooth'});
-  },1000);
-});
-
-$('receiptStamp').addEventListener('click',()=>{
-  const badge = $('approvedBadge');
-  badge.classList.remove('show');
-  void badge.offsetWidth;
-  badge.classList.add('show');
-});
-
-$('openLetter').addEventListener('click',()=>{
-  const button = $('openLetter');
-  const envelope = $('letterEnvelope');
-  const letter = $('letterCard');
-
-  button.disabled = true;
-  button.textContent = '♡ Opening your letter…';
-  envelope.classList.add('show');
-  setTimeout(()=>envelope.classList.add('open'),100);
-
-  setTimeout(()=>{
-    letter.classList.add('revealed');
-    button.classList.add('hide');
-    envelope.classList.add('hide');
-    letter.scrollIntoView({behavior:'smooth',block:'center'});
-  },1000);
-});
-
-function hearts(){
-  for(let i=0;i<18;i++){
-    const item = document.createElement('span');
-    item.className = 'floaty';
-    item.textContent = ['♡','♥','💕','✨'][Math.floor(Math.random()*4)];
-    item.style.left = Math.random()*95 + 'vw';
-    item.style.top = '100vh';
-    item.style.fontSize = (16 + Math.random()*20) + 'px';
-    document.body.appendChild(item);
-    setTimeout(()=>item.remove(),4200);
-  }
+}else{
+audio.pause();
+musicBtn.textContent = '▶ Play our song';
+vinyl.classList.remove('play');
 }
-
-$('fireworksBtn').addEventListener('click',()=>{
-  const emojis = ['🎆','✨','🎇','💖','🌟'];
-
-  for(let i=0;i<35;i++){
-    const item = document.createElement('span');
-    item.textContent = emojis[Math.floor(Math.random()*emojis.length)];
-    item.style.cssText = `position:fixed;z-index:9999;pointer-events:none;left:${Math.random()*90}vw;top:${Math.random()*80}vh;font-size:${18+Math.random()*24}px`;
-    document.body.appendChild(item);
-    item.animate([
-      {transform:'scale(.2) translateY(20px)',opacity:0},
-      {transform:'scale(1.5) translateY(-30px)',opacity:1},
-      {transform:'scale(.5) translateY(-90px)',opacity:0}
-    ],{duration:1600,easing:'ease-out'});
-    setTimeout(()=>item.remove(),1600);
-  }
 });
 
-function initScratch(){
-  const canvas = $('scratch');
-  if(canvas.dataset.ready)return;
-  canvas.dataset.ready = 'yes';
-
-  const ctx = canvas.getContext('2d');
-  const rect = canvas.getBoundingClientRect();
-  const ratio = window.devicePixelRatio || 1;
-  canvas.width = Math.round(rect.width*ratio);
-  canvas.height = Math.round(rect.height*ratio);
-
-  ctx.fillStyle = '#c77b98';
-  ctx.fillRect(0,0,canvas.width,canvas.height);
-  ctx.fillStyle = '#fff';
-  ctx.font = `bold ${18*ratio}px sans-serif`;
-  ctx.textAlign = 'center';
-  ctx.fillText('SCRATCH HERE ♡',canvas.width/2,canvas.height/2);
-
-  let drawing = false;
-
-  // Screen घुमाने के बाद भी सही जगह scratch होगा
-  function scratch(event){
-    if(!drawing)return;
-    const b = canvas.getBoundingClientRect();
-    const x = (event.clientX-b.left)*canvas.width/b.width;
-    const y = (event.clientY-b.top)*canvas.height/b.height;
-    ctx.globalCompositeOperation = 'destination-out';
-    ctx.beginPath();
-    ctx.arc(x,y,25*ratio,0,Math.PI*2);
-    ctx.fill();
-  }
-
-  canvas.addEventListener('pointerdown',event=>{
-    drawing = true;
-    canvas.setPointerCapture(event.pointerId);
-    scratch(event);
-  });
-  canvas.addEventListener('pointermove',scratch);
-  canvas.addEventListener('pointerup',()=>drawing=false);
-  canvas.addEventListener('pointercancel',()=>drawing=false);
+function syncMusicState(){
+  const playing = !audio.paused && !audio.ended;
+  musicBtn.textContent = playing ? 'Ⅱ Pause our song' : '▶ Play our song';
+  vinyl.classList.toggle('play', playing);
 }
-
-$('printBtn').addEventListener('click',()=>window.print());
-
-$('replayBtn').addEventListener('click',()=>{
-  window.scrollTo({top:0,behavior:'instant'});
-  window.location.reload();
+audio.addEventListener('play', syncMusicState);
+audio.addEventListener('pause', syncMusicState);
+audio.addEventListener('ended', syncMusicState);
+audio.addEventListener('error', ()=>{
+  musicStatus.textContent = 'Song could not load. Check the song file in GitHub and your internet connection.';
+  syncMusicState();
 });
 
-// Final file में editor पूरी तरह हटा दिया जाता है
-if($('ownerTools')) $('saveFinal').addEventListener('click',()=>{
-  const doc = new DOMParser().parseFromString(ORIGINAL_HTML,'text/html');
-  doc.getElementById('ownerTools').remove();
-  doc.getElementById('savedGiftData').textContent =
-    JSON.stringify(config).replace(/</g,'\\u003c');
-
-  const blob = new Blob(['<!DOCTYPE html>\n' + doc.documentElement.outerHTML],{type:'text/html;charset=utf-8'});
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = 'index.html';
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-  setTimeout(()=>URL.revokeObjectURL(url),5000);
-
-  $('saveStatus').textContent = 'Final gift downloaded! Upload this index.html to GitHub. ♡';
-});
-
-// Photo पर tap करने से बड़ी दिखेगी
-document.querySelectorAll('.photo img,.month-pic img').forEach(img=>{
-  img.addEventListener('click',()=>{
-    if(!img.naturalWidth)return;
-    $('lightboxImage').src = img.src;
-    $('photoLightbox').classList.add('show');
-  });
-});
-$('photoLightbox').addEventListener('click',e=>{
-  if(e.target !== $('lightboxImage')) $('photoLightbox').classList.remove('show');
-});
-</script></body></html>
+const musicChoice = document.getElementById('musicChoice');
+if(mu
